@@ -1,0 +1,192 @@
+(2026-11-07 14:22:25),0.0174236,0,start,1542.79,402,LicenseMgr Init : 
+(2026-11-07 14:22:26),0.0307486,0,end,1548.12,403,LicenseMgr Init : 
+(2026-11-07 14:22:29),0.0742997,0,start,1623.73,451,Analyze 
+(2026-11-07 14:22:29),0.0861934,0,end,1623.73,451,Analyze 
+(2026-11-07 14:22:29),0.086233,0,start,1623.73,451,Load VCS Message: 
+(2026-11-07 14:22:29),0.0874648,0,end,1623.73,448,Load VCS Message: 
+(2026-11-07 14:22:30),0.0918698,0,start,1623.73,450,Analyze 
+(2026-11-07 14:22:30),0.103499,0,end,1623.73,450,Analyze 
+(2026-11-07 14:22:30),0.103536,0,start,1623.73,450,Load VCS Message: 
+(2026-11-07 14:22:30),0.103619,0,end,1623.73,450,Load VCS Message: 
+(2026-11-07 14:22:30),0.10378,0,start,1623.73,449,Analyze 
+(2026-11-07 14:22:31),0.113949,0,end,1623.73,449,Analyze 
+(2026-11-07 14:22:31),0.113982,0,start,1623.73,449,Load VCS Message: 
+(2026-11-07 14:22:31),0.114044,0,end,1623.73,449,Load VCS Message: 
+(2026-11-07 14:22:31),0.115462,0,start,1623.73,450,Elaborate : 
+(2026-11-07 14:22:37),0.216339,0,end,1623.73,450,Elaborate : 
+(2026-11-07 14:22:37),0.216377,0,start,1623.73,450,Load VCS Message: 
+(2026-11-07 14:22:37),0.216436,0,end,1623.73,450,Load VCS Message: 
+(2026-11-07 14:22:37),0.216463,0,start,1623.73,450,LoadCircuitModel : 
+(2026-11-07 14:22:37),0.216543,0,start,1623.73,450,VsiLib_Restore : 
+(2026-11-07 14:22:37),0.216579,0,end,1623.73,450,VsiLib_Restore : 
+(2026-11-07 14:22:37),0.216608,0,end,1623.73,450,LoadCircuitModel : 
+(2026-11-07 14:22:37),0.216635,0,start,1623.73,450,BuildNetlist : 
+(2026-11-07 14:22:37),0.216665,0,start,1623.73,450,NLDM Build : 
+(2026-11-07 14:22:37),0.216846,0,end,1639.49,470,NLDM Build : 
+(2026-11-07 14:22:37),0.216898,1,start,1639.49,470,Cell properties : 
+(2026-11-07 14:22:37),0.216932,1,end,1639.49,470,Cell properties : 
+(2026-11-07 14:22:37),0.216962,0,end,1639.49,470,BuildNetlist : 
+(2026-11-07 14:22:37),0.217019,0,start,1639.49,470,PropertyLoad: Formal Property : 
+(2026-11-07 14:22:37),0.217049,0,end,1639.49,470,PropertyLoad: Formal Property : 
+(2026-11-07 14:22:37),0.217089,0,start,1639.49,470,PropertyLoad: Formal Property : 
+(2026-11-07 14:22:37),0.217118,0,end,1639.49,470,PropertyLoad: Formal Property : 
+(2026-11-07 14:22:37),0.217154,0,start,1639.49,470,PropertyLoad: Formal Property : 
+(2026-11-07 14:22:37),0.217185,0,end,1639.49,470,PropertyLoad: Formal Property : 
+(2026-11-07 14:22:37),0.217216,0,start,1639.49,470,set_abstractions: InvokedInAutoMode : 
+(2026-11-07 14:22:37),0.217244,0,end,1639.49,470,set_abstractions: InvokedInAutoMode : 
+(2026-11-07 14:22:37),0.217278,0,start,1639.49,470,StaticCheck: StaticCheckProcess : 
+(2026-11-07 14:22:37),0.217305,0,start,1639.49,470,StaticCheck: NldfgFlatDesign : 
+(2026-11-07 14:22:37),0.217329,0,start,1639.49,470,StaticCheck: createFlatDesign : 
+(2026-11-07 14:22:37),0.217451,0,end,1647.5,479,StaticCheck: createFlatDesign : 
+(2026-11-07 14:22:37),0.217478,0,start,1647.5,479,StaticCheck: legalize : 
+(2026-11-07 14:22:37),0.217512,0,end,1647.5,479,StaticCheck: legalize : 
+(2026-11-07 14:22:37),0.217541,0,start,1647.5,479,StaticCheck: computeNetEquivalences : 
+(2026-11-07 14:22:37),0.217572,0,end,1647.5,479,StaticCheck: computeNetEquivalences : 
+(2026-11-07 14:22:37),0.217596,0,start,1647.5,479,StaticCheck: eliminateBidirectionals : 
+(2026-11-07 14:22:37),0.217625,0,end,1647.5,479,StaticCheck: eliminateBidirectionals : 
+(2026-11-07 14:22:37),0.217654,0,end,1647.5,479,StaticCheck: NldfgFlatDesign : 
+(2026-11-07 14:22:37),0.217686,0,start,1647.5,479,StaticCheck: CombLoopCheck  : 
+(2026-11-07 14:22:37),0.217721,0,end,1647.5,479,StaticCheck: CombLoopCheck  : 
+(2026-11-07 14:22:37),0.217756,0,start,1647.5,479,StaticCheck: MultiDriverCheck  : 
+(2026-11-07 14:22:37),0.217788,0,end,1647.5,479,StaticCheck: MultiDriverCheck  : 
+(2026-11-07 14:22:37),0.217826,0,end,1647.5,470,StaticCheck: StaticCheckProcess : 
+(2026-11-07 14:22:37),0.218117,0,start,1647.5,470,populate SSF data: 
+(2026-11-07 14:22:37),0.218147,0,end,1647.5,470,populate SSF data: 
+(2026-11-07 14:22:37),0.218175,0,start,1647.5,470,DumpGateCountStats : 
+(2026-11-07 14:22:37),0.218241,0,end,1647.5,470,DumpGateCountStats : 
+(2026-11-07 14:22:37),0.218298,1,start,1647.5,479,ModuleDesignPropagation : 
+(2026-11-07 14:22:37),0.218325,1,end,1647.5,479,ModuleDesignPropagation : 
+(2026-11-07 14:22:37),0.218438,0,start,1647.5,479,map_by_name:  : 
+(2026-11-07 14:22:37),0.218939,0,start,1665.55,479,map_by_name: primary input/output : 
+(2026-11-07 14:22:37),0.219028,0,end,1665.55,479,map_by_name: primary input/output : 
+(2026-11-07 14:22:37),0.219137,0,end,1665.55,479,map_by_name:  : 
+(2026-11-07 14:22:37),0.220011,0,start,1665.55,480,sim build substep: 
+(2026-11-07 14:22:37),0.220058,0,start,1665.55,480,Check: ConstraintsProcess : 
+(2026-11-07 14:22:37),0.220146,0,start,1665.55,480,Check: PrepareConstraints : 
+(2026-11-07 14:22:37),0.220197,0,end,1665.55,480,Check: PrepareConstraints : 
+(2026-11-07 14:22:37),0.220227,0,start,1665.55,480,Check: CompileConstraints : 
+(2026-11-07 14:22:37),0.220312,0,end,1665.55,481,Check: CompileConstraints : 
+(2026-11-07 14:22:37),0.220338,0,start,1665.55,481,Check: InstrumentConstraints : 
+(2026-11-07 14:22:37),0.220394,0,end,1665.55,481,Check: InstrumentConstraints : 
+(2026-11-07 14:22:37),0.220423,0,end,1665.55,481,Check: ConstraintsProcess : 
+(2026-11-07 14:22:37),0.220751,0,end,1665.55,489,sim build substep: 
+(2026-11-07 14:22:37),0.22078,0,start,1665.55,489,sim run substep: 
+(2026-11-07 14:22:37),0.220913,0,end,1665.55,493,sim run substep: 
+(2026-11-07 14:22:37),0.220948,0,start,1665.55,493,sim_save_reset : 
+(2026-11-07 14:22:37),0.22215,0,end,1670.24,481,sim_save_reset : 
+(2026-11-07 14:22:38),0.222393,0,start,1670.24,481,CompileProperty : 
+(2026-11-07 14:22:40),0.261959,0,end,1670.24,481,CompileProperty : 
+(2026-11-07 14:22:40),0.261999,0,start,1670.24,481,BanffAddSvaProperty: buildPropertyModules : 
+(2026-11-07 14:22:40),0.262033,0,start,1670.24,481,BanffAddSvaProperty: loadCircuitModel : 
+(2026-11-07 14:22:40),0.26208,0,start,1670.24,481,VsiLib_Restore : 
+(2026-11-07 14:22:40),0.26211,0,end,1670.24,481,VsiLib_Restore : 
+(2026-11-07 14:22:40),0.262138,0,end,1670.24,481,BanffAddSvaProperty: loadCircuitModel : 
+(2026-11-07 14:22:40),0.262168,0,start,1670.24,481,BanffAddSvaProperty: createModel : 
+(2026-11-07 14:22:40),0.262199,0,end,1670.24,481,BanffAddSvaProperty: createModel : 
+(2026-11-07 14:22:40),0.262228,0,start,1670.24,481,BanffAddSvaProperty: buildPropertyHierScopes : 
+(2026-11-07 14:22:40),0.26227,0,end,1670.24,481,BanffAddSvaProperty: buildPropertyHierScopes : 
+(2026-11-07 14:22:40),0.262298,0,start,1670.24,481,BanffAddSvaProperty: destroySimonCircuit : 
+(2026-11-07 14:22:40),0.262326,0,end,1670.24,481,BanffAddSvaProperty: destroySimonCircuit : 
+(2026-11-07 14:22:40),0.262354,0,start,1670.24,481,BanffAddSvaProperty: buildPropertyModulesCallback : 
+(2026-11-07 14:22:40),0.262385,0,start,1670.24,481,BanffAddSvaProperty: instrumentProperty : 
+(2026-11-07 14:22:40),0.262488,0,end,1670.24,481,BanffAddSvaProperty: instrumentProperty : 
+(2026-11-07 14:22:40),0.262539,0,start,1670.24,481,PropertyLoad: Formal Property : 
+(2026-11-07 14:22:40),0.262598,0,end,1670.24,481,PropertyLoad: Formal Property : 
+(2026-11-07 14:22:40),0.262631,0,end,1670.24,481,BanffAddSvaProperty: buildPropertyModulesCallback : 
+(2026-11-07 14:22:40),0.262662,0,end,1670.24,481,BanffAddSvaProperty: buildPropertyModules : 
+(2026-11-07 14:22:44),0.324921,0,start,1670.24,481,Check: check_fv : 
+(2026-11-07 14:22:44),0.324959,0,start,1670.24,481,Check: BuildFormal : 
+(2026-11-07 14:22:44),0.324995,0,start,1670.24,481,Check: Init : 
+(2026-11-07 14:22:44),0.325027,0,end,1670.24,481,Check: Init : 
+(2026-11-07 14:22:44),0.325059,0,start,1670.24,481,Check: ResetSetup : 
+(2026-11-07 14:22:44),0.325094,0,start,1670.24,481,Check: EnvInstrumentation : 
+(2026-11-07 14:22:44),0.325129,0,end,1670.24,481,Check: EnvInstrumentation : 
+(2026-11-07 14:22:44),0.325167,0,end,1670.24,481,Check: ResetSetup : 
+(2026-11-07 14:22:44),0.325197,0,start,1670.24,481,Check: BotEotInstr : 
+(2026-11-07 14:22:44),0.325226,0,end,1670.24,481,Check: BotEotInstr : 
+(2026-11-07 14:22:44),0.325258,0,start,1670.24,481,Check: VPSetup : 
+(2026-11-07 14:22:44),0.325314,0,end,1670.24,481,Check: VPSetup : 
+(2026-11-07 14:22:44),0.325348,0,start,1670.24,481,Check: VPReset : 
+(2026-11-07 14:22:44),0.325487,0,end,1670.24,481,Check: VPReset : 
+(2026-11-07 14:22:44),0.325515,0,start,1670.24,481,Check: InitApp : 
+(2026-11-07 14:22:44),0.325542,0,start,1670.24,481,Check: InitSEQ : 
+(2026-11-07 14:22:44),0.325818,0,end,1670.24,481,Check: InitSEQ : 
+(2026-11-07 14:22:44),0.325906,0,end,1670.24,481,Check: InitApp : 
+(2026-11-07 14:22:44),0.325937,0,start,1670.24,481,Check: FormalModel : 
+(2026-11-07 14:22:44),0.325966,0,start,1670.24,481,DfgBuild: Setup : 
+(2026-11-07 14:22:44),0.325997,0,start,1670.24,481,DfgBuild: ValidateNLDMOperators : 
+(2026-11-07 14:22:44),0.326031,0,end,1670.24,481,DfgBuild: ValidateNLDMOperators : 
+(2026-11-07 14:22:44),0.326058,0,end,1670.24,481,DfgBuild: Setup : 
+(2026-11-07 14:22:44),0.32609,0,start,1670.24,481,DfgBuild: ReuseCheck : 
+(2026-11-07 14:22:44),0.326121,0,end,1670.24,481,DfgBuild: ReuseCheck : 
+(2026-11-07 14:22:44),0.326153,0,start,1670.24,481,DfgBuild: Flatten : 
+(2026-11-07 14:22:44),0.326217,0,end,1670.24,490,DfgBuild: Flatten : 
+(2026-11-07 14:22:44),0.326247,0,start,1670.24,490,DfgBuild: ClockSetup : 
+(2026-11-07 14:22:44),0.326275,0,end,1670.24,490,DfgBuild: ClockSetup : 
+(2026-11-07 14:22:44),0.326305,0,start,1670.24,490,DfgBuild: Modeling : 
+(2026-11-07 14:22:44),0.326339,0,end,1670.24,490,DfgBuild: Modeling : 
+(2026-11-07 14:22:44),0.326366,0,start,1670.24,490,DfgBuild: FlatRemodel : 
+(2026-11-07 14:22:44),0.3264,0,end,1670.24,490,DfgBuild: FlatRemodel : 
+(2026-11-07 14:22:44),0.326426,0,start,1670.24,490,DfgBuild: NldfgBuild : 
+(2026-11-07 14:22:44),0.32645,0,end,1670.24,490,DfgBuild: NldfgBuild : 
+(2026-11-07 14:22:44),0.326478,0,start,1670.24,490,NldfgBuild : Print statistics 
+(2026-11-07 14:22:44),0.326504,0,end,1670.24,490,NldfgBuild : Print statistics 
+(2026-11-07 14:22:44),0.326531,0,start,1670.24,490,NldfgBuild : Cutpoint Insertion 
+(2026-11-07 14:22:44),0.326564,0,end,1670.24,490,NldfgBuild : Cutpoint Insertion 
+(2026-11-07 14:22:44),0.326589,0,start,1670.24,490,NldfgBuild : Compute net equivalences 
+(2026-11-07 14:22:44),0.326615,0,end,1670.24,490,NldfgBuild : Compute net equivalences 
+(2026-11-07 14:22:44),0.326642,0,start,1670.24,490,NldfgBuild : Eliminate bidirectionals 
+(2026-11-07 14:22:44),0.326666,0,end,1670.24,490,NldfgBuild : Eliminate bidirectionals 
+(2026-11-07 14:22:44),0.326691,0,start,1670.24,490,NldfgBuild : Remove false combo loops 
+(2026-11-07 14:22:44),0.326729,0,end,1670.24,490,NldfgBuild : Remove false combo loops 
+(2026-11-07 14:22:44),0.32676,0,start,1670.24,490,NldfgBuild : Create dfg 
+(2026-11-07 14:22:44),0.326786,0,start,1670.24,490,NldfgBuild : Create graph function 
+(2026-11-07 14:22:44),0.326856,0,end,1670.24,491,NldfgBuild : Create graph function 
+(2026-11-07 14:22:44),0.326885,0,start,1670.24,491,NldfgBuild : Create scopes 
+(2026-11-07 14:22:44),0.32692,0,end,1670.24,491,NldfgBuild : Create scopes 
+(2026-11-07 14:22:44),0.326948,0,start,1670.24,491,NldfgBuild : Initial setup 
+(2026-11-07 14:22:44),0.326975,0,end,1670.24,491,NldfgBuild : Initial setup 
+(2026-11-07 14:22:44),0.327003,0,start,1670.24,491,NldfgBuild : Create graph 
+(2026-11-07 14:22:44),0.327043,0,end,1670.24,491,NldfgBuild : Create graph 
+(2026-11-07 14:22:44),0.327074,0,start,1670.24,491,NldfgBuild : Create terminal sinks and sources 
+(2026-11-07 14:22:44),0.327127,0,end,1670.24,491,NldfgBuild : Create terminal sinks and sources 
+(2026-11-07 14:22:44),0.327154,0,start,1670.24,491,NldfgBuild : Compute dependencies 
+(2026-11-07 14:22:44),0.327183,0,end,1670.24,491,NldfgBuild : Compute dependencies 
+(2026-11-07 14:22:44),0.327211,0,start,1670.24,491,NldfgBuild : Compute combinational SCCs 
+(2026-11-07 14:22:44),0.32724,0,end,1670.24,491,NldfgBuild : Compute combinational SCCs 
+(2026-11-07 14:22:44),0.327269,0,start,1670.24,491,NldfgBuild : Compute templates 
+(2026-11-07 14:22:44),0.327399,0,end,1670.24,491,NldfgBuild : Compute templates 
+(2026-11-07 14:22:44),0.32743,0,start,1670.24,491,NldfgBuild : Eliminate combinational SCCs 
+(2026-11-07 14:22:44),0.32746,0,end,1670.24,491,NldfgBuild : Eliminate combinational SCCs 
+(2026-11-07 14:22:44),0.327488,0,start,1670.24,491,NldfgBuild : Computing sequential SCCs 
+(2026-11-07 14:22:44),0.327519,0,end,1670.24,491,NldfgBuild : Computing sequential SCCs 
+(2026-11-07 14:22:44),0.327545,0,start,1670.24,491,NldfgBuild : Create simulator clocks, changeAts and Triggers 
+(2026-11-07 14:22:44),0.327574,0,end,1670.24,491,NldfgBuild : Create simulator clocks, changeAts and Triggers 
+(2026-11-07 14:22:44),0.327602,0,start,1670.24,491,NldfgBuild : SymSimulator Analysis and computation 
+(2026-11-07 14:22:44),0.327765,0,end,1670.24,491,NldfgBuild : SymSimulator Analysis and computation 
+(2026-11-07 14:22:44),0.327796,0,end,1670.24,491,NldfgBuild : Create dfg 
+(2026-11-07 14:22:44),0.327826,0,start,1670.24,491,StaticCheck: StaticCheckProcess : 
+(2026-11-07 14:22:44),0.327852,0,start,1670.24,491,StaticCheck: NldfgFlatDesign : 
+(2026-11-07 14:22:44),0.327879,0,end,1670.24,491,StaticCheck: NldfgFlatDesign : 
+(2026-11-07 14:22:44),0.327906,0,start,1670.24,491,StaticCheck: CombLoopCheck  : 
+(2026-11-07 14:22:44),0.327946,0,end,1670.24,491,StaticCheck: CombLoopCheck  : 
+(2026-11-07 14:22:44),0.327976,0,start,1670.24,491,StaticCheck: MultiDriverCheck  : 
+(2026-11-07 14:22:44),0.328007,0,end,1670.24,491,StaticCheck: MultiDriverCheck  : 
+(2026-11-07 14:22:44),0.328035,0,end,1670.24,491,StaticCheck: StaticCheckProcess : 
+(2026-11-07 14:22:44),0.328064,0,start,1670.24,491,DfgBuild: DfgRemodel : 
+(2026-11-07 14:22:44),0.32835,0,end,1670.24,490,DfgBuild: DfgRemodel : 
+(2026-11-07 14:22:44),0.328386,0,end,1670.24,481,Check: FormalModel : 
+(2026-11-07 14:22:44),0.328417,0,end,1670.24,481,Check: BuildFormal : 
+(2026-11-07 14:22:44),0.328443,0,start,1670.24,481,Check: GCDB : 
+(2026-11-07 14:22:44),0.328511,0,end,1670.24,481,Check: GCDB : 
+(2026-11-07 14:22:44),0.328608,0,start,1670.24,481,Check: Tanglewood : 
+(2026-11-07 14:22:44),0.331665,0,end,1670.24,481,Check: Tanglewood : 
+(2026-11-07 14:22:44),0.331693,0,end,1670.24,481,Check: check_fv : 
+(2026-11-07 14:22:53),0.480073,0,start,1670.24,481,DfgBuild: First_fileCopyForSaveOnTheFly : 
+(2026-11-07 14:22:53),0.480698,0,end,1670.24,481,DfgBuild: First_fileCopyForSaveOnTheFly : 
+(2026-11-07 14:22:53),0.481425,0,start,1670.24,481,DfgBuild: saveProofDb_lastUpdate : 
+(2026-11-07 14:22:53),0.481571,0,end,1670.24,481,DfgBuild: saveProofDb_lastUpdate : 
+(2026-11-07 14:22:53),0.481694,0,start,1670.24,481,compressRMADB: compressRMADB : 
+(2026-11-07 14:22:53),0.482395,0,end,1670.24,481,compressRMADB: compressRMADB : 
+(2026-11-07 14:22:53),0.482432,0,start,1670.24,481,deleteAllFilesExceptGz: deleteAllFilesExceptGz : 
+(2026-11-07 14:22:53),0.482923,0,end,1670.24,481,deleteAllFilesExceptGz: deleteAllFilesExceptGz : 

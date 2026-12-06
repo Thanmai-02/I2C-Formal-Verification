@@ -1,0 +1,20 @@
+16:52:25 : gui:phobos.ece.pdx.edu:44785
+16:52:25 : ___vcstRenameMan
+16:52:27 : ___vcDumpDefMsgColor
+16:52:27 : ___vcChangeMsgColor msg_color_warn magenta
+16:52:27 : ___vcChangeMsgColor msg_color_info black
+16:52:27 : MasterSourceFile run_seq.tcl
+16:52:39 : ___fvSavePropDBToStream
+16:52:39 : get_snips -verdi
+16:52:39 : ___vcDisplayAbstractSrcFromAutoBBox
+16:52:39 : get_blackbox -designs -verdi
+16:52:39 : get_glassbox -verdi
+16:52:39 : get_snips -verdi
+16:52:39 : ___fvWaitAnnotation
+16:52:39 : ___fvSetReuseWave
+16:52:39 : action aaVerdiRestoreClipboard -trigger
+16:52:39 : ___fvSyncSignoffCovParam {action aaMonetSyncSignoffCovParam -effortIndex 0 -trigger}
+16:52:39 : ___fvSavePropDBToStream
+16:52:39 : ___fvReportConstant {/home/bhanusai/common/Desktop/ECE506-Project_Fall2026/SR/Run/vcst_rtdb/.internal/verdi/constant.xml}
+16:52:42 : check_fv
+16:52:42 : ___fvReportGridUsage /home/bhanusai/common/Desktop/ECE506-Project_Fall2026/SR/Run/vcst_rtdb/.internal/verdi/gridUsage.xml0

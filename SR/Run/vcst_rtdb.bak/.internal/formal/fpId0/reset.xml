@@ -1,0 +1,37 @@
+<?xml version="1.0"?>
+<File version="1">
+	<State>
+		<Pair vector="8'b0" name="spec.SR" />
+		<Pair vector="1'b0" name="impl.DFFInstance[0].m.Q" />
+		<Pair vector="1'b0" name="impl.DFFInstance[1].m.Q" />
+		<Pair vector="1'b0" name="impl.DFFInstance[2].m.Q" />
+		<Pair vector="1'b0" name="impl.DFFInstance[3].m.Q" />
+		<Pair vector="1'b0" name="impl.DFFInstance[4].m.Q" />
+		<Pair vector="1'b0" name="impl.DFFInstance[5].m.Q" />
+		<Pair vector="1'b0" name="impl.DFFInstance[6].m.Q" />
+		<Pair vector="1'b0" name="impl.DFFInstance[7].m.Q" />
+		<Pair vector="1'b1" name="_BM_CLKGEN_.CSR0_2" />
+		<Pair vector="1'b0" name="i_prop_VCFSVAC0._SVAC_1_ended_reg" />
+		<Pair vector="1'b0" name="i_prop_VCFSVAC0._SVAC_1_ended_reg_0" />
+	</State>
+	<Input>
+		<Pair vector="1'bx" name="_BME.impl.LSBIn" />
+		<Pair vector="8'bx" name="_BME.impl.D" />
+		<Pair vector="1'b1" name="_BME.$reset" />
+		<Pair vector="1'bx" name="_BME.impl.MSBIn" />
+		<Pair vector="1'b1" name="_atZero" />
+		<Pair vector="3'bx" name="_BME.impl.S" />
+		<Pair vector="1'bx" name="impl.Clear" />
+		<Pair vector="1'bx" name="impl.Clock" />
+		<Pair vector="8'bx" name="impl.D" />
+		<Pair vector="1'bx" name="impl.LSBIn" />
+		<Pair vector="1'bx" name="impl.MSBIn" />
+		<Pair vector="3'bx" name="impl.S" />
+		<Pair vector="1'bx" name="spec.Clear" />
+		<Pair vector="1'bx" name="spec.Clock" />
+		<Pair vector="8'bx" name="spec.D" />
+		<Pair vector="1'bx" name="spec.LSBIn" />
+		<Pair vector="1'bx" name="spec.MSBIn" />
+		<Pair vector="3'bx" name="spec.S" />
+	</Input>
+</File>

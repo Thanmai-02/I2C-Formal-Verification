@@ -1,0 +1,123 @@
+
+
+### action	Num_calls 7	Total_time 0.201557	Total_CpuTime 0.01	Total malloc-M 0
+1	Shell:	Time:0.137437	CpuTime:0.00	 Malloc-MB:0
+2	Shell:	Time:0.043367	CpuTime:0.00	 Malloc-MB:0
+3	Shell:	Time:0.00688	CpuTime:0.01	 Malloc-MB:0
+4	Shell:	Time:0.00489	CpuTime:0.00	 Malloc-MB:0
+5	Shell:	Time:0.004799	CpuTime:0.00	 Malloc-MB:0
+6	Shell:	Time:0.003737	CpuTime:0.00	 Malloc-MB:0
+
+### analyze	Num_calls 2	Total_time 1.78186	Total_CpuTime 0.82	Total malloc-M -1
+1	File:run_seq.tcl::3	Time:1.0637	CpuTime:0.56	 Malloc-MB:-1
+2	File:run_seq.tcl::4	Time:0.718165	CpuTime:0.26	 Malloc-MB:0
+
+### check_fv	Num_calls 1	Total_time 0.409441	Total_CpuTime 0.13	Total malloc-M 0
+1	Shell:	Time:0.409441	CpuTime:0.13	 Malloc-MB:0
+
+### configure_tag	Num_calls 1	Total_time 0.066432	Total_CpuTime 0.06	Total malloc-M 5
+1	File:/pkgs/synopsys/current/vc_static/auxx/monet/tcl/merge_commands.tcl::0	Time:0.066432	CpuTime:0.06	 Malloc-MB:5
+
+### create_clock	Num_calls 1	Total_time 0.046816	Total_CpuTime 0.06	Total malloc-M 0
+1	File:run_seq.tcl::9	Time:0.046816	CpuTime:0.06	 Malloc-MB:0
+
+### create_proc_command	Num_calls 244	Total_time 0.031616	Total_CpuTime 0.03	Total malloc-M 1
+
+### create_reset	Num_calls 1	Total_time 0.002546	Total_CpuTime 0	Total malloc-M 0
+1	File:run_seq.tcl::10	Time:0.002546	CpuTime:0.00	 Malloc-MB:0
+
+### elaborate_seq	Num_calls 1	Total_time 6.88601	Total_CpuTime 2.12	Total malloc-M 30
+1	File:run_seq.tcl::5	Time:6.88601	CpuTime:2.12	 Malloc-MB:30
+
+### fv_app	Num_calls 1	Total_time 0.000131	Total_CpuTime 0	Total malloc-M 0
+
+### fv_update_command_consistency_flow	Num_calls 1	Total_time 0.001289	Total_CpuTime 0	Total malloc-M 0
+1	File:/pkgs/synopsys/current/vc_static/auxx/monet/tcl/fv_command_consistency_helper.tcl::0	Time:0.001289	CpuTime:0.00	 Malloc-MB:0
+
+### fv_var_report	Num_calls 1	Total_time 8.4e-05	Total_CpuTime 0	Total malloc-M 0
+
+### fvassert	Num_calls 1	Total_time 2.43148	Total_CpuTime 0.86	Total malloc-M 0
+1	File:run_seq.tcl::15	Time:2.43148	CpuTime:0.86	 Malloc-MB:0
+
+### get_blackbox	Num_calls 1	Total_time 0.000213	Total_CpuTime 0	Total malloc-M 0
+
+### get_glassbox	Num_calls 1	Total_time 0.000349	Total_CpuTime 0	Total malloc-M 0
+
+### get_message_db_ptr	Num_calls 1	Total_time 2.3e-05	Total_CpuTime 0	Total malloc-M 0
+
+### get_report_db_ptr	Num_calls 1	Total_time 2e-05	Total_CpuTime 0	Total malloc-M 0
+
+### get_snips	Num_calls 2	Total_time 0.000472	Total_CpuTime 0	Total malloc-M 0
+
+### map_by_name	Num_calls 1	Total_time 0.044108	Total_CpuTime 0.02	Total malloc-M 0
+1	File:run_seq.tcl::7	Time:0.044108	CpuTime:0.02	 Malloc-MB:0
+
+### proc_cmd_command_consistency_check	Num_calls 1	Total_time 0.000221	Total_CpuTime 0	Total malloc-M 0
+
+### report_constant	Num_calls 1	Total_time 0.000449	Total_CpuTime 0	Total malloc-M 0
+
+### report_grid_usage	Num_calls 1	Total_time 0.000267	Total_CpuTime 0	Total malloc-M 0
+
+### report_vcst_var	Num_calls 1	Total_time 0.003699	Total_CpuTime 0	Total malloc-M 0
+1	Shell:	Time:0.003699	CpuTime:0.00	 Malloc-MB:0
+
+### restore_session	Num_calls 1	Total_time 0.000193	Total_CpuTime 0	Total malloc-M 0
+
+### sim_run	Num_calls 1	Total_time 0.056704	Total_CpuTime 0.02	Total malloc-M 13
+1	File:run_seq.tcl::12	Time:0.056704	CpuTime:0.02	 Malloc-MB:13
+
+### sim_save_reset	Num_calls 1	Total_time 0.074051	Total_CpuTime 0	Total malloc-M -11
+1	File:run_seq.tcl::13	Time:0.074051	CpuTime:0.00	 Malloc-MB:-11
+
+### verdi_cmd	Num_calls 3	Total_time 0.745403	Total_CpuTime 0	Total malloc-M 0
+1	Shell:	Time:0.51651	CpuTime:0.00	 Malloc-MB:0
+2	Shell:	Time:0.215171	CpuTime:0.00	 Malloc-MB:0
+3	Shell:	Time:0.013722	CpuTime:0.00	 Malloc-MB:0
+
+ ****************************Shell commands Recording************************
+___fvReportGridUsage /home/bhanusai/common/Desktop/ECE560-Finalproject_f26/SR/Run/vcst_rtdb/.internal/verdi/gridUsage.xml0
+
+
+ ****************************ThreadTask Recording************************
+Thread: CommonMgr Time: 0(s) Mem: 0(KB) MaxSize: 0
+Thread: ReportDb Time: 0.207564(s) Mem: 304(KB) MaxSize: 5
+Thread: watchdog Time: 0.000478983(s) Mem: 0(KB) MaxSize: 1
+
+
+ ****************************ProcessTask Recording************************
+
+ Task : VCS Analyzer Task
+ args: sh,-c,$VCS_HOME/bin/vlogan  -kdb=common_elab /home/bhanusai/common/Desktop/ECE560-Finalproject_f26/SR/Run/vcst_rtdb/.internal/design/undef_vcs.v -Xvd_opts=-silent,+disable_message+C00373,-ssy,-ssv,-ssz -file /home/bhanusai/common/Desktop/ECE560-Finalproject_f26/SR/Run/vcst_rtdb/.internal/design/analyzeCmd1 -kdb=incopt  -Xufe=parallel:incrdump  -full64  -libfile_opt 
+ file: run_seq.tcl line: 3
+ Start Time: 4.46111, 1.5
+ End Time: 5.24597, 1.81
+
+ Task : VCS Analyzer Task
+ args: sh,-c,$VCS_HOME/bin/vlogan  -kdb=common_elab /home/bhanusai/common/Desktop/ECE560-Finalproject_f26/SR/Run/vcst_rtdb/.internal/design/undef_vcs.v -Xvd_opts=-silent,+disable_message+C00373,-ssy,-ssv,-ssz -file /home/bhanusai/common/Desktop/ECE560-Finalproject_f26/SR/Run/vcst_rtdb/.internal/design/analyzeCmd2 -kdb=incopt  -Xufe=parallel:incrdump  -full64  -libfile_opt 
+ file: run_seq.tcl line: 4
+ Start Time: 5.51166, 2.06
+ End Time: 6.2151, 2.32
+
+ Task : VCS Analyzer Task
+ args: sh,-c,$VCS_HOME/bin/vlogan  -kdb=common_elab /home/bhanusai/common/Desktop/ECE560-Finalproject_f26/SR/Run/vcst_rtdb/.internal/design/undef_vcs.v -Xvd_opts=-silent,+disable_message+C00373,-ssy,-ssv,-ssz -file /home/bhanusai/common/Desktop/ECE560-Finalproject_f26/SR/Run/vcst_rtdb/.internal/design/analyzeCmd3 -kdb=incopt  -Xufe=parallel:incrdump  -full64  -libfile_opt 
+ file: run_seq.tcl line: 5
+ Start Time: 6.22686, 2.32
+ End Time: 6.8406, 2.51
+
+ Task : VCS Elaborater Task
+ args: sh,-c,$VCS_HOME/bin/vcs -file /home/bhanusai/common/Desktop/ECE560-Finalproject_f26/SR/Run/vcst_rtdb/.internal/design/elaborateCmd -Xvcstatic_extns=0x4  -Xvcstatic_extns=0x1000  -Xvcstatic_extns=0x100  +warn=noSM_CCE  -units  -error=IRRIPS  -kdb=common_elab  -Xufe=parallel:incrdump  -kdb=incopt  +warn=noKDB-ELAB-E  -Xverdi_elab_opts=-saveLevel  -verdi_opts "-logdir /home/bhanusai/common/Desktop/ECE560-Finalproject_f26/SR/Run/vcst_rtdb/verdi/elabcomLog " -Xvd_opts=,-ssy,-ssv,-ssz,-silent,+disable_message+C00373, -full64 
+ file: run_seq.tcl line: 5
+ Start Time: 6.92632, 2.59
+ End Time: 13.098, 4.44
+
+ Task : compileProperty
+ args: sh,-c,$VCS_HOME/bin/vcs -sverilog  -Xmonet  -scm /home/bhanusai/common/Desktop/ECE560-Finalproject_f26/SR/Run/vcst_rtdb/.internal/design/_VCF_PROP_0.xml -o /home/bhanusai/common/Desktop/ECE560-Finalproject_f26/SR/Run/vcst_rtdb/.internal/design/work._VCF_PROP_0.exe -Mdir=/home/bhanusai/common/Desktop/ECE560-Finalproject_f26/SR/Run/vcst_rtdb/.internal/design/csrc +warn=noIWNF +warn=noELW_UNBOUND -suppress=DB_LOAD -suppress=SIMU-RESOLUTION -q -l /home/bhanusai/common/Desktop/ECE560-Finalproject_f26/SR/Run/vcst_rtdb/logs/_VCF_PROP_0.vcslog  -assert svaext  -cm assert  -error=noMPD  -full64 /home/bhanusai/common/Desktop/ECE560-Finalproject_f26/SR/Run/vcst_rtdb/.internal/formal/_prop_0.sv
+ file: run_seq.tcl line: 15
+ Start Time: 13.3425, 4.55
+ End Time: 15.7576, 5.41
+
+ Task : TW_0
+ args: seeq1,-log,/home/bhanusai/common/Desktop/ECE560-Finalproject_f26/SR/Run/vcst_rtdb/.internal/formal/fpId0/tw/tw.log.gz,-interactive,-workDir,/home/bhanusai/common/Desktop/ECE560-Finalproject_f26/SR/Run/vcst_rtdb/.internal/formal/fpId0/tw,-worker,4,-encryptLogs,-gz_logfile,-script,/pkgs/synopsys/current/vc_static/auxx/monet/tcl/seq_vsi_init.tcl,-exec,mpRunGenericTclMaster,-time,12
+ file:  line: 0
+ Start Time: 19.7693, 5.52
+ End Time: 29.0147, 6.04

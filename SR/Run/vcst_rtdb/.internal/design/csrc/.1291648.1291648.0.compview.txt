@@ -1,0 +1,7 @@
+Command exited with non-zero status 237
+{"vcs1":{"timestamp_begin":1795308758.393080541, "rt":0.32, "ut":0.18, "st":0.07}}
+{"SNPS_VCS_INTERNAL_ROOT_START_TIME": 1795308757.136795265}
+{"VCS_COMP_START_TIME": 1795308757.136795265}
+{"VCS_COMP_END_TIME": 1795308758.874883568}
+{"VCS_USER_OPTIONS": "-sverilog -Xmonet -scm /home/bhanusai/common/Desktop/ECE506-Project_Fall2026/SR/Run/vcst_rtdb/.internal/design/_VCF_PROP_0.xml -o /home/bhanusai/common/Desktop/ECE506-Project_Fall2026/SR/Run/vcst_rtdb/.internal/design/work._VCF_PROP_0.exe -Mdir=/home/bhanusai/common/Desktop/ECE506-Project_Fall2026/SR/Run/vcst_rtdb/.internal/design/csrc +warn=noIWNF +warn=noELW_UNBOUND -suppress=DB_LOAD -suppress=SIMU-RESOLUTION -q -l /home/bhanusai/common/Desktop/ECE506-Project_Fall2026/SR/Run/vcst_rtdb/logs/_VCF_PROP_0.vcslog -assert svaext -cm assert -error=noMPD -full64 /home/bhanusai/common/Desktop/ECE506-Project_Fall2026/SR/Run/vcst_rtdb/.internal/formal/_prop_0.sv"}
+{"vcs1": {"peak_mem": 348212}}

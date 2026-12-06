@@ -1,0 +1,17 @@
+
+VLOGAN	= vlogan
+VLOGAN_OPT	= -kdb=common_elab -kdb=incopt -sverilog -skip_translate_body +define+SYNTHESIS -q -timescale=1ns/1ns -full64 -work impl -full64
+
+all :		_VCSgd_UuNSGd_1.db \
+	_VCSgd_ZKe7Le_1.db \
+
+
+
+_VCSgd_UuNSGd_1.db :	/home/bhanusai/common/Desktop/ECE506-Project_Fall2026/SR/Run/vcst_rtdb/.internal/design/undef_vcs.v 
+		${VLOGAN}  ${VLOGAN_OPT} /home/bhanusai/common/Desktop/ECE506-Project_Fall2026/SR/Run/vcst_rtdb/.internal/design/undef_vcs.v
+
+
+_VCSgd_ZKe7Le_1.db :	../RTL/shift_register.sv 
+		${VLOGAN}  ${VLOGAN_OPT} ../RTL/shift_register.sv
+
+

@@ -1,0 +1,17 @@
+BEGIN_VIOLATION
+RULE_NAME:SV_CFEA
+FILE_NAME:../RTL/shift_register_2.sv
+LINE_NUMBER:26
+VCS_SEVERITY:Warning
+MESSAGE:  Value must be assigned to at least the first ENUM in a set. VCST_RETMODULE:_vcs_unit__1
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:SV_CFEAA
+FILE_NAME:../RTL/shift_register_2.sv
+LINE_NUMBER:26
+VCS_SEVERITY:Warning
+MESSAGE:  Value must be assigned to all ENUM in a set. MODULE:_vcs_unit__1
+END_VIOLATION
+
+
