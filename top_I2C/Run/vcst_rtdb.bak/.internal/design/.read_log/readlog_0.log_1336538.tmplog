@@ -1,0 +1,104 @@
+BEGIN_VIOLATION
+RULE_NAME:SM_UST
+FILE_NAME:../RTL/I2C_slave_sva.sva
+LINE_NUMBER:21
+VCS_SEVERITY:Warning
+MESSAGE:  Unsupported system task &apos;$display&apos; will be ignored for synthesis
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:SM_UST
+FILE_NAME:../RTL/I2C_slave_sva.sva
+LINE_NUMBER:28
+VCS_SEVERITY:Warning
+MESSAGE:  Unsupported system task &apos;$display&apos; will be ignored for synthesis
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:SM_UST
+FILE_NAME:../RTL/I2C_slave_sva.sva
+LINE_NUMBER:35
+VCS_SEVERITY:Warning
+MESSAGE:  Unsupported system task &apos;$display&apos; will be ignored for synthesis
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:SM_UST
+FILE_NAME:../RTL/I2C_slave_sva.sva
+LINE_NUMBER:42
+VCS_SEVERITY:Warning
+MESSAGE:  Unsupported system task &apos;$display&apos; will be ignored for synthesis
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:SM_UST
+FILE_NAME:../RTL/I2C_slave_sva.sva
+LINE_NUMBER:51
+VCS_SEVERITY:Warning
+MESSAGE:  Unsupported system task &apos;$display&apos; will be ignored for synthesis
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:SM_UST
+FILE_NAME:../RTL/I2C_slave_sva.sva
+LINE_NUMBER:59
+VCS_SEVERITY:Warning
+MESSAGE:  Unsupported system task &apos;$display&apos; will be ignored for synthesis
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:SM_UST
+FILE_NAME:../RTL/I2C_slave_sva.sva
+LINE_NUMBER:67
+VCS_SEVERITY:Warning
+MESSAGE:  Unsupported system task &apos;$display&apos; will be ignored for synthesis
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:SM_UST
+FILE_NAME:../RTL/I2C_slave_sva.sva
+LINE_NUMBER:75
+VCS_SEVERITY:Warning
+MESSAGE:  Unsupported system task &apos;$display&apos; will be ignored for synthesis
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:SM_UST
+FILE_NAME:../RTL/I2C_slave_sva.sva
+LINE_NUMBER:83
+VCS_SEVERITY:Warning
+MESSAGE:  Unsupported system task &apos;$display&apos; will be ignored for synthesis
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:SM_UST
+FILE_NAME:../RTL/I2C_slave_sva.sva
+LINE_NUMBER:91
+VCS_SEVERITY:Warning
+MESSAGE:  Unsupported system task &apos;$display&apos; will be ignored for synthesis
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:SM_UST
+FILE_NAME:../RTL/I2C_slave_sva.sva
+LINE_NUMBER:99
+VCS_SEVERITY:Warning
+MESSAGE:  Unsupported system task &apos;$display&apos; will be ignored for synthesis
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:SM_UST
+FILE_NAME:../RTL/I2C_slave_sva.sva
+LINE_NUMBER:109
+VCS_SEVERITY:Warning
+MESSAGE:  Unsupported system task &apos;$display&apos; will be ignored for synthesis
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:SM_UST
+FILE_NAME:../RTL/I2C_slave_sva.sva
+LINE_NUMBER:118
+VCS_SEVERITY:Warning
+MESSAGE:  Unsupported system task &apos;$display&apos; will be ignored for synthesis
+END_VIOLATION
+

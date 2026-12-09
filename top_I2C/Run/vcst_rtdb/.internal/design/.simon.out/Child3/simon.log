@@ -1,0 +1,30 @@
+
+Warning-[SM_UST] Unsupported System Task
+../RTL/shift_register_sva.sva, 17
+  Unsupported system task '$display' will be ignored for synthesis
+
+
+Warning-[SM_UST] Unsupported System Task
+../RTL/shift_register_sva.sva, 25
+  Unsupported system task '$display' will be ignored for synthesis
+
+
+Warning-[SM_UST] Unsupported System Task
+../RTL/shift_register_sva.sva, 33
+  Unsupported system task '$display' will be ignored for synthesis
+
+
+Warning-[SM_MLAC] Modelling latched logic for always_comb
+../RTL/I2C_master.sv, 76
+  Modelling latched logic for always_comb for signal 'addr'.
+
+
+Warning-[SM_MLAC] Modelling latched logic for always_comb
+../RTL/I2C_master.sv, 76
+  Modelling latched logic for always_comb for signal 'data'.
+
+
+Warning-[SM_MLAC] Modelling latched logic for always_comb
+../RTL/I2C_master.sv, 76
+  Modelling latched logic for always_comb for signal 'wr_rdn_en'.
+

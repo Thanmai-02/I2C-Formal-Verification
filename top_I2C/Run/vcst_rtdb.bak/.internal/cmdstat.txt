@@ -1,0 +1,72 @@
+
+
+### check_fv	Num_calls 1	Total_time 7.2265	Total_CpuTime 2.75	Total malloc-M 0
+1	File:run.tcl::28	Time:7.2265	CpuTime:2.75	 Malloc-MB:0
+
+### configure_tag	Num_calls 1	Total_time 0.052103	Total_CpuTime 0.04	Total malloc-M 5
+1	File:/pkgs/synopsys/current/vc_static/auxx/monet/tcl/merge_commands.tcl::0	Time:0.052103	CpuTime:0.04	 Malloc-MB:5
+
+### create_clock	Num_calls 1	Total_time 0.02421	Total_CpuTime 0.03	Total malloc-M 0
+1	File:run.tcl::5	Time:0.02421	CpuTime:0.03	 Malloc-MB:0
+
+### create_proc_command	Num_calls 244	Total_time 0.019564	Total_CpuTime 0	Total malloc-M 1
+
+### create_reset	Num_calls 1	Total_time 0.001698	Total_CpuTime 0	Total malloc-M 0
+1	File:run.tcl::6	Time:0.001698	CpuTime:0.00	 Malloc-MB:0
+
+### fv_app	Num_calls 1	Total_time 0.000119	Total_CpuTime 0	Total malloc-M 0
+
+### fv_update_command_consistency_flow	Num_calls 1	Total_time 0.000941	Total_CpuTime 0	Total malloc-M 0
+
+### fvassume	Num_calls 6	Total_time 0.012073	Total_CpuTime 0.01	Total malloc-M 0
+1	File:run.tcl::14	Time:0.003013	CpuTime:0.01	 Malloc-MB:0
+2	File:run.tcl::17	Time:0.001913	CpuTime:0.00	 Malloc-MB:0
+3	File:run.tcl::18	Time:0.001855	CpuTime:0.00	 Malloc-MB:0
+4	File:run.tcl::15	Time:0.001819	CpuTime:0.00	 Malloc-MB:0
+5	File:run.tcl::19	Time:0.001808	CpuTime:0.00	 Malloc-MB:0
+6	File:run.tcl::16	Time:0.001665	CpuTime:0.00	 Malloc-MB:0
+
+### get_message_db_ptr	Num_calls 1	Total_time 1.2e-05	Total_CpuTime 0	Total malloc-M 0
+
+### get_report_db_ptr	Num_calls 1	Total_time 9e-06	Total_CpuTime 0	Total malloc-M 0
+
+### read_file	Num_calls 1	Total_time 5.02026	Total_CpuTime 3.09	Total malloc-M 32
+1	File:run.tcl::3	Time:5.02026	CpuTime:3.09	 Malloc-MB:32
+
+### report_fv	Num_calls 1	Total_time 0.032756	Total_CpuTime 0.03	Total malloc-M 2
+1	File:run.tcl::30	Time:0.032756	CpuTime:0.03	 Malloc-MB:2
+
+### report_vcst_var	Num_calls 1	Total_time 0.003511	Total_CpuTime 0	Total malloc-M 0
+1	Shell:	Time:0.003511	CpuTime:0.00	 Malloc-MB:0
+
+### restore_session	Num_calls 1	Total_time 0.000125	Total_CpuTime 0	Total malloc-M 0
+
+### sim_run	Num_calls 1	Total_time 0.065766	Total_CpuTime 0.03	Total malloc-M 15
+1	File:run.tcl::8	Time:0.065766	CpuTime:0.03	 Malloc-MB:15
+
+### sim_save_reset	Num_calls 1	Total_time 0.081286	Total_CpuTime 0	Total malloc-M -11
+1	File:run.tcl::9	Time:0.081286	CpuTime:0.00	 Malloc-MB:-11
+
+ ****************************Shell commands Recording************************
+MasterSourceFile run.tcl
+
+
+ ****************************ThreadTask Recording************************
+Thread: CommonMgr Time: 0(s) Mem: 0(KB) MaxSize: 0
+Thread: ReportDb Time: 0.420961(s) Mem: 23488(KB) MaxSize: 76
+Thread: watchdog Time: 0.000771046(s) Mem: -8(KB) MaxSize: 1
+
+
+ ****************************ProcessTask Recording************************
+
+ Task : VCS Reader Task
+ args: sh,-c,$VCS_HOME/bin/vcs /home/bhanusai/common/Desktop/ECE506-Project_Fall2026/top_I2C/Run/vcst_rtdb/.internal/design/undef_vcs.v -file /home/bhanusai/common/Desktop/ECE506-Project_Fall2026/top_I2C/Run/vcst_rtdb/.internal/design/vcsCmd -Xvcstatic_extns=0x100  +warn=noSM_CCE  -error=IRRIPS  -kdb=common_elab  -Xufe=parallel:incrdump  -kdb=incopt  +warn=noKDB-ELAB-E  +warn=noELW_UNBOUND  -Xverdi_elab_opts=-saveLevel  -verdi_opts "-logdir /home/bhanusai/common/Desktop/ECE506-Project_Fall2026/top_I2C/Run/vcst_rtdb/verdi/elabcomLog " -Xvd_opts=-silent,-ssy,-ssv,-ssz,+disable_message+C00373, -full64
+ file: run.tcl line: 3
+ Start Time: 4.22403, 1.05
+ End Time: 9.12248, 4.05
+
+ Task : TW_0
+ args: tw_master_csc,-log,/home/bhanusai/common/Desktop/ECE506-Project_Fall2026/top_I2C/Run/vcst_rtdb/.internal/formal/fpId0/tw/tw.log,-interactive,-workDir,/home/bhanusai/common/Desktop/ECE506-Project_Fall2026/top_I2C/Run/vcst_rtdb/.internal/formal/fpId0/tw,-worker,4,-encryptLogs,-time,12
+ file: run.tcl line: 28
+ Start Time: 9.94137, 4.56
+ End Time: 16.6179, 6.95

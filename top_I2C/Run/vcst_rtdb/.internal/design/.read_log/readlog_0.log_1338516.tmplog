@@ -1,0 +1,48 @@
+BEGIN_VIOLATION
+RULE_NAME:SM_UST
+FILE_NAME:../RTL/shift_register_sva.sva
+LINE_NUMBER:17
+VCS_SEVERITY:Warning
+MESSAGE:  Unsupported system task &apos;$display&apos; will be ignored for synthesis
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:SM_UST
+FILE_NAME:../RTL/shift_register_sva.sva
+LINE_NUMBER:25
+VCS_SEVERITY:Warning
+MESSAGE:  Unsupported system task &apos;$display&apos; will be ignored for synthesis
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:SM_UST
+FILE_NAME:../RTL/shift_register_sva.sva
+LINE_NUMBER:33
+VCS_SEVERITY:Warning
+MESSAGE:  Unsupported system task &apos;$display&apos; will be ignored for synthesis
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:SM_MLAC
+FILE_NAME:../RTL/I2C_master.sv
+LINE_NUMBER:76
+VCS_SEVERITY:Warning
+MESSAGE:  Modelling latched logic for always_comb for signal &apos;addr&apos;.
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:SM_MLAC
+FILE_NAME:../RTL/I2C_master.sv
+LINE_NUMBER:76
+VCS_SEVERITY:Warning
+MESSAGE:  Modelling latched logic for always_comb for signal &apos;data&apos;.
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:SM_MLAC
+FILE_NAME:../RTL/I2C_master.sv
+LINE_NUMBER:76
+VCS_SEVERITY:Warning
+MESSAGE:  Modelling latched logic for always_comb for signal &apos;wr_rdn_en&apos;.
+END_VIOLATION
+

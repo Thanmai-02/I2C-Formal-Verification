@@ -1,0 +1,24 @@
+BEGIN_VIOLATION
+RULE_NAME:SM_MLAC
+FILE_NAME:../RTL/I2C_master.sv
+LINE_NUMBER:76
+VCS_SEVERITY:Warning
+MESSAGE:  Modelling latched logic for always_comb for signal &apos;addr&apos;.
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:SM_MLAC
+FILE_NAME:../RTL/I2C_master.sv
+LINE_NUMBER:76
+VCS_SEVERITY:Warning
+MESSAGE:  Modelling latched logic for always_comb for signal &apos;data&apos;.
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:SM_MLAC
+FILE_NAME:../RTL/I2C_master.sv
+LINE_NUMBER:76
+VCS_SEVERITY:Warning
+MESSAGE:  Modelling latched logic for always_comb for signal &apos;wr_rdn_en&apos;.
+END_VIOLATION
+

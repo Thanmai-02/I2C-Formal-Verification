@@ -1,0 +1,15 @@
+(null).i2c_package#../RTL/I2C_package.sv
+(null).top_I2C#../RTL/top_I2C.sv
+(null).Mux8to1#../RTL/shift_register.sv
+(null).I2C_master#../RTL/I2C_master.sv
+(null).I2C_slave#../RTL/I2C_slave.sv
+(null).I2C_master_sva#../RTL/I2C_master_sva.sva
+(null).I2C_slave_sva#../RTL/I2C_slave_sva.sva
+(null).shift_register_sva#../RTL/shift_register_sva.sva
+(null).I2C_protocol_sva#../RTL/I2C_protocol_sva.sv
+(null).I2C_end2end_sva#../RTL/I2C_end2end_sva.sv
+(null).I2C_master_cov#../RTL/I2C_coverage.sv
+(null).I2C_slave_cov#../RTL/I2C_coverage.sv
+(null).I2C_assume_sva#../RTL/I2C_assume_sva.sv
+(null).shift_register#../RTL/shift_register.sv
+(null).DFF#../RTL/shift_register.sv

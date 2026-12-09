@@ -1,0 +1,80 @@
+BEGIN_VIOLATION
+RULE_NAME:SM_UST
+FILE_NAME:../RTL/I2C_master_sva.sva
+LINE_NUMBER:17
+VCS_SEVERITY:Warning
+MESSAGE:  Unsupported system task &apos;$display&apos; will be ignored for synthesis
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:SM_UST
+FILE_NAME:../RTL/I2C_master_sva.sva
+LINE_NUMBER:24
+VCS_SEVERITY:Warning
+MESSAGE:  Unsupported system task &apos;$display&apos; will be ignored for synthesis
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:SM_UST
+FILE_NAME:../RTL/I2C_master_sva.sva
+LINE_NUMBER:31
+VCS_SEVERITY:Warning
+MESSAGE:  Unsupported system task &apos;$display&apos; will be ignored for synthesis
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:SM_UST
+FILE_NAME:../RTL/I2C_master_sva.sva
+LINE_NUMBER:38
+VCS_SEVERITY:Warning
+MESSAGE:  Unsupported system task &apos;$display&apos; will be ignored for synthesis
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:SM_UST
+FILE_NAME:../RTL/I2C_master_sva.sva
+LINE_NUMBER:45
+VCS_SEVERITY:Warning
+MESSAGE:  Unsupported system task &apos;$display&apos; will be ignored for synthesis
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:SM_UST
+FILE_NAME:../RTL/I2C_master_sva.sva
+LINE_NUMBER:53
+VCS_SEVERITY:Warning
+MESSAGE:  Unsupported system task &apos;$display&apos; will be ignored for synthesis
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:SM_UST
+FILE_NAME:../RTL/I2C_master_sva.sva
+LINE_NUMBER:60
+VCS_SEVERITY:Warning
+MESSAGE:  Unsupported system task &apos;$display&apos; will be ignored for synthesis
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:SM_UST
+FILE_NAME:../RTL/I2C_master_sva.sva
+LINE_NUMBER:67
+VCS_SEVERITY:Warning
+MESSAGE:  Unsupported system task &apos;$display&apos; will be ignored for synthesis
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:SM_UST
+FILE_NAME:../RTL/I2C_master_sva.sva
+LINE_NUMBER:74
+VCS_SEVERITY:Warning
+MESSAGE:  Unsupported system task &apos;$display&apos; will be ignored for synthesis
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:SM_UST
+FILE_NAME:../RTL/I2C_protocol_sva.sv
+LINE_NUMBER:41
+VCS_SEVERITY:Warning
+MESSAGE:  Unsupported system task &apos;$error&apos; will be ignored for synthesis
+END_VIOLATION
+

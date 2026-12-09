@@ -1,0 +1,285 @@
+
+                                   VC Static 
+
+              Version V-2023.12-SP2-3 for linux64 - Oct 12, 2024 
+
+                    Copyright (c) 2010 - 2024 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+restore_session -level default
+
+MasterSourceFile run.tcl
+set_fml_appmode FPV
+set design top_I2C
+read_file -top top_I2C -format sverilog -sva -vcs {-f ../Run/filelist}
+Info: Invoking New SVA Compiler Instrument...
+Info: SVAC-NC Start
+Info: SVAC-NC Finished
+Info: Invoking Simon...
+Info: Simon VCS Start
+
+Warning-[SM_UST] Unsupported System Task
+../RTL/I2C_master_sva.sva, 17
+  Unsupported system task '$display' will be ignored for synthesis
+
+Warning-[SM_UST] Unsupported System Task
+../RTL/I2C_master_sva.sva, 24
+  Unsupported system task '$display' will be ignored for synthesis
+
+Warning-[SM_UST] Unsupported System Task
+../RTL/I2C_master_sva.sva, 31
+  Unsupported system task '$display' will be ignored for synthesis
+
+Warning-[SM_UST] Unsupported System Task
+../RTL/I2C_master_sva.sva, 38
+  Unsupported system task '$display' will be ignored for synthesis
+
+Warning-[SM_UST] Unsupported System Task
+../RTL/I2C_master_sva.sva, 45
+  Unsupported system task '$display' will be ignored for synthesis
+
+Warning-[SM_UST] Unsupported System Task
+../RTL/I2C_master_sva.sva, 53
+  Unsupported system task '$display' will be ignored for synthesis
+
+Warning-[SM_UST] Unsupported System Task
+../RTL/I2C_master_sva.sva, 60
+  Unsupported system task '$display' will be ignored for synthesis
+
+Warning-[SM_UST] Unsupported System Task
+../RTL/I2C_slave_sva.sva, 21
+  Unsupported system task '$display' will be ignored for synthesis
+
+Warning-[SM_UST] Unsupported System Task
+../RTL/I2C_master_sva.sva, 67
+  Unsupported system task '$display' will be ignored for synthesis
+
+Warning-[SM_UST] Unsupported System Task
+../RTL/I2C_slave_sva.sva, 28
+  Unsupported system task '$display' will be ignored for synthesis
+
+Warning-[SM_UST] Unsupported System Task
+../RTL/I2C_master_sva.sva, 74
+  Unsupported system task '$display' will be ignored for synthesis
+
+Warning-[SM_UST] Unsupported System Task
+../RTL/I2C_slave_sva.sva, 35
+  Unsupported system task '$display' will be ignored for synthesis
+
+Warning-[SM_UST] Unsupported System Task
+../RTL/I2C_slave_sva.sva, 42
+  Unsupported system task '$display' will be ignored for synthesis
+
+Warning-[SM_UST] Unsupported System Task
+../RTL/I2C_slave_sva.sva, 51
+  Unsupported system task '$display' will be ignored for synthesis
+
+Warning-[SM_UST] Unsupported System Task
+../RTL/I2C_slave_sva.sva, 59
+  Unsupported system task '$display' will be ignored for synthesis
+
+Warning-[SM_UST] Unsupported System Task
+../RTL/I2C_slave_sva.sva, 67
+  Unsupported system task '$display' will be ignored for synthesis
+
+Warning-[SM_UST] Unsupported System Task
+../RTL/I2C_slave_sva.sva, 75
+  Unsupported system task '$display' will be ignored for synthesis
+
+Warning-[SM_UST] Unsupported System Task
+../RTL/I2C_slave_sva.sva, 83
+  Unsupported system task '$display' will be ignored for synthesis
+
+Warning-[SM_UST] Unsupported System Task
+../RTL/I2C_slave_sva.sva, 91
+  Unsupported system task '$display' will be ignored for synthesis
+
+Warning-[SM_UST] Unsupported System Task
+../RTL/I2C_slave_sva.sva, 99
+  Unsupported system task '$display' will be ignored for synthesis
+
+Warning-[SM_UST] Unsupported System Task
+../RTL/I2C_slave_sva.sva, 109
+  Unsupported system task '$display' will be ignored for synthesis
+
+Warning-[SM_UST] Unsupported System Task
+../RTL/I2C_slave_sva.sva, 118
+  Unsupported system task '$display' will be ignored for synthesis
+
+Warning-[SM_UST] Unsupported System Task
+../RTL/shift_register_sva.sva, 17
+  Unsupported system task '$display' will be ignored for synthesis
+
+Warning-[SM_UST] Unsupported System Task
+../RTL/I2C_protocol_sva.sv, 41
+  Unsupported system task '$error' will be ignored for synthesis
+
+Warning-[SM_UST] Unsupported System Task
+../RTL/shift_register_sva.sva, 25
+  Unsupported system task '$display' will be ignored for synthesis
+
+Warning-[SM_UST] Unsupported System Task
+../RTL/shift_register_sva.sva, 33
+  Unsupported system task '$display' will be ignored for synthesis
+
+Warning-[SM_MLAC] Modelling latched logic for always_comb
+../RTL/I2C_master.sv, 76
+  Modelling latched logic for always_comb for signal 'addr'.
+
+Warning-[SM_MLAC] Modelling latched logic for always_comb
+../RTL/I2C_master.sv, 76
+  Modelling latched logic for always_comb for signal 'data'.
+
+Warning-[SM_MLAC] Modelling latched logic for always_comb
+../RTL/I2C_master.sv, 76
+  Modelling latched logic for always_comb for signal 'wr_rdn_en'.
+
+Note-[SM_EMPTY_DU] Marking empty Module/Entity as blackbox
+../RTL/I2C_coverage.sv, 61
+  Module/Entity 'I2C_slave_cov' is marked as a blackbox because it is empty
+
+Warning-[SM_BB_LIST] Blackbox module list
+  List of modules in design which are blackboxed by tool/user (1): 
+  I2C_slave_cov
+
+=======================================================
+VCS CPU Time(s)     :0.56
+SIMON CPU Time(s)   :0.99
+SIMON Total Time(s) :0.47
+Peak Memory(MB)     :384
+=======================================================
+Info: Simon VCS Finished
+Info: Simon call complete 
+Info: Exiting after Simon Analysis 
+Verdi KDB elaboration done and the database successfully generated: 0 error(s), 0 warning(s)
+[Info] DB_COPT045: Vcs analyzer task has finished.
+[Info] PROP_I_COLLECT: Collecting Source Properties from the view:top_I2C.
+# Gate Counts 
+Number of Flat Instances = 11948
+Number of Operator = 11946
+Number of Libcells = 0
+Number of Black-Box Instances = 2
+Number of FlipFlop BitWise = 4343
+Number of Latch Bitwise = 17
+Number of Nand BitWise = 22
+Number of Comb logic = 6466
+
+create_clock clk -period 100
+create_reset reset_n -sense low
+sim_run -stable
+[Info] SIM_I_CREATE: Create Simulation Model.
+sim_save_reset
+# ---------------------------
+# Basic assumptions (boolean expressions only)
+# ---------------------------
+fvassume -expr {reset_n !== 1'bx}
+fvassume -expr {Master_enable !== 1'bx}
+fvassume -expr {rd_wr_en !== 1'bx}
+fvassume -expr {addr_in !== 8'hxx}
+fvassume -expr {D_in !== 8'hxx}
+fvassume -expr {S_in !== 3'bxxx}
+# NOTE: the "no multiple writes" and "stable read address" constraints use
+# ##[1:$] and |-> / $past, which fvassume cannot parse. They now live as
+# assume properties in ../RTL/I2C_assume_sva.sv (added to filelist).
+# ---------------------------
+# PROVE
+# ---------------------------
+check_fv -block
+[Info] FORMAL_I_CREATE: Create Formal Model:top_I2C.
+[Warning] POTENTIAL_SETUP_ISSUES: There are potential setup issues. Please run check_fv_setup to confirm.
+	  Reset: 1  Clock: 2  Glitch: 0  Osc_loop: 0  Osc_seq: 0
+[Info] FORMAL_I_RUN: Starting formal verification for check_fv
+	  Id: 0  Goals: 58  Constraints: 8  Block Mode: true
+[Info] LIC_UNUSED_WORKERS: 8 unused worker(s) based 1 licenses needed to support 4 workers requested.
+	Use 'set_grid_usage' to maximize worker usage and improve performance, if there are sufficient compute resources to support more workers.
+	Each runtime license supports 12 workers.
+[Info] LIC_RT_CHECKOUT: VC Formal run time license checkout. Base:1  FPV:1.
+[Info] RETRIEVE_LEARN_DATA: Retrieved learned data from (local directory) top_I2C_learn_dir.
+report_fv -list
+
+  Summary Results
+   Property Summary: FPV
+   -----------------
+   > Assertion
+     - # found        : 26
+     - # proven       : 26
+
+   > Vacuity
+     - # found        : 27
+     - # non_vacuous  : 27
+
+   > Cover
+     - # found        : 5
+     - # covered      : 5
+
+   > Constraint
+     - # found        : 9
+
+
+  List Results
+   Property List:
+   --------------
+   > Assertion
+     # Assertion: 26
+     [   4] proven                   (non_vacuous)  -  top_I2C.i_I2C_master.assert_master.assertion_m1_a
+     [   5] proven                   (non_vacuous)  -  top_I2C.i_I2C_master.assert_master.assertion_m2_a
+     [   6] proven                   (non_vacuous)  -  top_I2C.i_I2C_master.assert_master.assertion_m3_a
+     [   7] proven                   (non_vacuous)  -  top_I2C.i_I2C_master.assert_master.assertion_m4_a
+     [   8] proven                   (non_vacuous)  -  top_I2C.i_I2C_master.assert_master.assertion_m5_a
+     [   9] proven                   (non_vacuous)  -  top_I2C.i_I2C_master.assert_master.assertion_m6_a
+     [  10] proven                   (non_vacuous)  -  top_I2C.i_I2C_master.assert_master.assertion_m7_a
+     [  11] proven                   (non_vacuous)  -  top_I2C.i_I2C_master.assert_master.assertion_m8_a
+     [  12] proven                   (non_vacuous)  -  top_I2C.i_I2C_master.assert_master.assertion_m9_a
+     [  13] proven                   (non_vacuous)  -  top_I2C.assert_protocol.unnamed$$_5
+     [  17] proven                   (non_vacuous)  -  top_I2C.i_I2C_slave.assert_slave.assertion_s10_a
+     [  18] proven                   (non_vacuous)  -  top_I2C.i_I2C_slave.assert_slave.assertion_s11_a
+     [  19] proven                   (non_vacuous)  -  top_I2C.i_I2C_slave.assert_slave.assertion_s12_a
+     [  20] proven                   (non_vacuous)  -  top_I2C.i_I2C_slave.assert_slave.assertion_s13_a
+     [  21] proven                   (non_vacuous)  -  top_I2C.i_I2C_slave.assert_slave.assertion_s1_a
+     [  22] proven                   (non_vacuous)  -  top_I2C.i_I2C_slave.assert_slave.assertion_s2_a
+     [  23] proven                   (non_vacuous)  -  top_I2C.i_I2C_slave.assert_slave.assertion_s3_a
+     [  24] proven                   (non_vacuous)  -  top_I2C.i_I2C_slave.assert_slave.assertion_s4_a
+     [  25] proven                   (non_vacuous)  -  top_I2C.i_I2C_slave.assert_slave.assertion_s5_a
+     [  26] proven                   (non_vacuous)  -  top_I2C.i_I2C_slave.assert_slave.assertion_s6_a
+     [  27] proven                   (non_vacuous)  -  top_I2C.i_I2C_slave.assert_slave.assertion_s7_a
+     [  28] proven                   (non_vacuous)  -  top_I2C.i_I2C_slave.assert_slave.assertion_s8_a
+     [  29] proven                   (non_vacuous)  -  top_I2C.i_I2C_slave.assert_slave.assertion_s9_a
+     [  30] proven                   (non_vacuous)  -  top_I2C.i_SR.assert_sr.assertion_sr1_a
+     [  31] proven                   (non_vacuous)  -  top_I2C.i_SR.assert_sr.assertion_sr2_a
+     [  32] proven                   (non_vacuous)  -  top_I2C.i_SR.assert_sr.assertion_sr3_a
+
+   > Cover
+     # Cover: 5
+     [   2] covered     (depth=33)                  -  top_I2C.i_I2C_slave.assert_end2end.unnamed$$_1
+     [   3] covered     (depth=33)                  -  top_I2C.i_I2C_slave.assert_end2end.unnamed$$_2
+     [  14] covered     (depth=3)                   -  top_I2C.assert_protocol.unnamed$$_6
+     [  15] covered     (depth=2)                   -  top_I2C.assert_protocol.unnamed$$_7
+     [  16] covered     (depth=3)                   -  top_I2C.assert_protocol.unnamed$$_8
+
+   > Constraint
+     # Constraint: 9
+     [   0] constrained                             -  top_I2C.i_I2C_slave.assume_slave.asm_single_write
+     [   1] constrained              (non_vacuous)  -  top_I2C.i_I2C_slave.assume_slave.asm_stable_read_addr
+     [  33] constrained                             -  constant_33 - reset_n==1
+     [  34] constrained                             -  script_prop_34 - reset_n !== 1'bx
+     [  35] constrained                             -  script_prop_35 - Master_enable !== 1'bx
+     [  36] constrained                             -  script_prop_36 - rd_wr_en !== 1'bx
+     [  37] constrained                             -  script_prop_37 - addr_in !== 8'hxx
+     [  38] constrained                             -  script_prop_38 - D_in !== 8'hxx
+     [  39] constrained                             -  script_prop_39 - S_in !== 3'bxxx
+
+
+
+action aaVerdiRestoreClipboard -trigger

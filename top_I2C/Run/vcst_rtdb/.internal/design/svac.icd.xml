@@ -1,0 +1,1087 @@
+<ICD>
+  <SystemReset name="" value="" />
+  <Module name="I2C_assume_sva" DesignLang="Verilog" FileName="../RTL/I2C_assume_sva.sv" LineNo="3">
+    <ModuleVariant name="I2C_assume_sva"  CheckerModule="">
+      <Property name="asm_single_write" type="assume" kind="concurrent" InFunction="0" HasLocalVars="0" IsUnsupportedLocalVarAssume="0" PropLang="SVA" FileName="../RTL/I2C_assume_sva.sv" LineNo="18" MultiAutomata="1">
+        <PropertySource><![CDATA[asm_single_write: assume property(@(posedge clk) disable iff ((!reset_n)) (not (legal_write_done ##[1:$] legal_write_done)));
+
+]]></PropertySource>
+        <Clock>
+        <ClockSignal signal="clk" />
+        </Clock>
+        <DisableIff>
+          <DisableIffSignal signal="reset_n" />
+        </DisableIff>
+        <PropertyLeafs> 
+          <PropertyLeaf signal="clk" ClkEventSig="1" />
+          <PropertyLeaf signal="legal_write_done" PropertySig="1" />
+        </PropertyLeafs> 
+        <RegInitializations> 
+          <RegInitialization signal="_SVAC_26_states" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_26_ended_reg" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_26_asrt_nd_ended_reg_0" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_26_owe_0" rhs="6'b111111" />
+          <RegInitialization signal="_SVAC_26_owe_1" rhs="6'b0" />
+          <RegInitialization signal="_SVAC_26_asrt_nd_ended_reg" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_26_owe" rhs="7'b1111111" />
+        </RegInitializations> 
+        <PropertyEncoding type="Deterministic" kind="negativeAlways" IsTautology="0" >
+          <EndedSignal signal="_SVAC_26_asrt_nd_ended_reg_0" />
+          <InitSignal signal="_SVAC_26_init_0" />
+          <FairnessSignal signal="_SVAC_26_fairness_0" />
+          <InvarSignal signal="_SVAC_26_trans_of_state_0_0" />
+          <InvarSignal signal="_SVAC_26_trans_of_state_1_0" />
+          <InvarSignal signal="_SVAC_26_trans_of_state_2_0" />
+          <InvarSignal signal="_SVAC_26_trans_of_state_3_0" />
+          <InvarSignal signal="_SVAC_26_trans_of_state_4_0" />
+          <InvarSignal signal="_SVAC_26_trans_of_state_5_0" />
+          <NonDetInput signal="_SVAC_26_next_layer_0[0:5]" />
+          <NonDetRegister signal="_SVAC_26_layer_0[0:5]" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="positiveAlways" IsTautology="0" >
+          <EndedSignal signal="_SVAC_26_ended_reg" />
+          <InitSignal signal="_SVAC_26_init_1" />
+          <FairnessSignal signal="_SVAC_26_fairness_1" />
+          <InvarSignal signal="_SVAC_26_trans_of_state_0_1" />
+          <InvarSignal signal="_SVAC_26_trans_of_state_1_1" />
+          <InvarSignal signal="_SVAC_26_trans_of_state_2_1" />
+          <InvarSignal signal="_SVAC_26_trans_of_state_3_1" />
+          <InvarSignal signal="_SVAC_26_trans_of_state_4_1" />
+          <InvarSignal signal="_SVAC_26_trans_of_state_5_1" />
+          <NonDetInput signal="_SVAC_26_next_layer_1[0:5]" />
+          <NonDetRegister signal="_SVAC_26_layer_1[0:5]" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="positiveEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_26_asrt_nd_ended_reg" />
+          <InitSignal signal="_SVAC_26_init" />
+          <FairnessSignal signal="_SVAC_26_fairness" />
+          <InvarSignal signal="_SVAC_26_trans_of_state_0" />
+          <InvarSignal signal="_SVAC_26_trans_of_state_1" />
+          <InvarSignal signal="_SVAC_26_trans_of_state_2" />
+          <InvarSignal signal="_SVAC_26_trans_of_state_3" />
+          <InvarSignal signal="_SVAC_26_trans_of_state_4" />
+          <InvarSignal signal="_SVAC_26_trans_of_state_5" />
+          <InvarSignal signal="_SVAC_26_trans_of_state_6" />
+          <NonDetInput signal="_SVAC_26_next_layer[0:6]" />
+          <NonDetRegister signal="_SVAC_26_layer[0:6]" />
+        </PropertyEncoding>
+      </Property>
+      <Property name="asm_stable_read_addr" type="assume" kind="concurrent" InFunction="0" HasLocalVars="0" IsUnsupportedLocalVarAssume="0" PropLang="SVA" FileName="../RTL/I2C_assume_sva.sv" LineNo="24" MultiAutomata="1" IsImplication="1">
+        <PropertySource><![CDATA[asm_stable_read_addr: assume property(@(posedge clk) disable iff ((!reset_n)) ((((present_state == SEND_ADDR_ACK) && (m_rd_wrn == 1)) && (!illegal_addr)) |-> (m_addr == $past(m_addr, 1))));
+
+]]></PropertySource>
+        <Clock>
+        <ClockSignal signal="clk" />
+        </Clock>
+        <DisableIff>
+          <DisableIffSignal signal="reset_n" />
+        </DisableIff>
+        <PropertyLeafs> 
+          <PropertyLeaf signal="clk" ClkEventSig="1" />
+          <PropertyLeaf signal="illegal_addr" PropertySig="1" AntecedentSig="1" />
+          <PropertyLeaf signal="m_addr" PropertySig="1" AntecedentSig="1" ConsequentSig="1" />
+          <PropertyLeaf signal="m_rd_wrn" PropertySig="1" AntecedentSig="1" />
+          <PropertyLeaf signal="present_state" PropertySig="1" AntecedentSig="1" />
+        </PropertyLeafs> 
+        <RegInitializations> 
+          <RegInitialization signal="_SVAC_27_ended_reg_0" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_27_ended_reg_1" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_27_ended_reg" rhs="1'b0" />
+        </RegInitializations> 
+        <PropertyEncoding type="Deterministic" kind="negativeAlways" IsTautology="0" >
+          <EndedSignal signal="_SVAC_27_ended_reg_0" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="vacuityEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_27_ended_reg_1" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="positiveEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_27_ended_reg" />
+        </PropertyEncoding>
+      </Property>
+      <VariantInstance name="top_I2C.i_I2C_slave.assume_slave" FileName="../RTL/I2C_assume_sva.sv" LineNo="32">
+      </VariantInstance>
+    </ModuleVariant>
+  </Module>
+  <Module name="I2C_end2end_sva" DesignLang="Verilog" FileName="../RTL/I2C_end2end_sva.sv" LineNo="1">
+    <ModuleVariant name="I2C_end2end_sva"  CheckerModule="">
+      <Property name="unnamed$$_1" type="cover" kind="concurrent" InFunction="0" HasLocalVars="1" IsUnsupportedLocalVarAssume="1" PropLang="SVA" FileName="../RTL/I2C_end2end_sva.sv" LineNo="33" MultiAutomata="1">
+        <PropertySource><![CDATA[unnamed$$_1: cover property(p_write_then_read_same_data);
+
+]]></PropertySource>
+        <Clock>
+        <ClockSignal signal="clk" />
+        </Clock>
+        <DisableIff>
+          <DisableIffSignal signal="reset_n" />
+        </DisableIff>
+        <PropertyLeafs> 
+          <PropertyLeaf signal="LV$unnamed$$_1_saved_addr" PropertySig="1" />
+          <PropertyLeaf signal="LV$unnamed$$_1_saved_data" PropertySig="1" />
+          <PropertyLeaf signal="clk" ClkEventSig="1" />
+          <PropertyLeaf signal="data_out" PropertySig="1" />
+          <PropertyLeaf signal="m_addr" PropertySig="1" />
+          <PropertyLeaf signal="m_data" PropertySig="1" />
+          <PropertyLeaf signal="read_ok" PropertySig="1" />
+          <PropertyLeaf signal="write_ok" PropertySig="1" />
+        </PropertyLeafs> 
+        <RegInitializations> 
+          <RegInitialization signal="_SVAC_28_states" rhs="1000'b0" />
+          <RegInitialization signal="_SVAC_28_ended_reg" rhs="1'b0" />
+        </RegInitializations> 
+        <PropertyEncoding type="Deterministic" kind="positiveEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_28_ended_reg" />
+        </PropertyEncoding>
+      </Property>
+      <Property name="unnamed$$_2" type="cover" kind="concurrent" InFunction="0" HasLocalVars="0" IsUnsupportedLocalVarAssume="0" PropLang="SVA" FileName="../RTL/I2C_end2end_sva.sv" LineNo="36" MultiAutomata="1">
+        <PropertySource><![CDATA[unnamed$$_2: cover property(@(posedge clk) disable iff ((!reset_n)) write_ok ##[1:1000] read_ok);
+
+]]></PropertySource>
+        <Clock>
+        <ClockSignal signal="clk" />
+        </Clock>
+        <DisableIff>
+          <DisableIffSignal signal="reset_n" />
+        </DisableIff>
+        <PropertyLeafs> 
+          <PropertyLeaf signal="clk" ClkEventSig="1" />
+          <PropertyLeaf signal="read_ok" PropertySig="1" />
+          <PropertyLeaf signal="write_ok" PropertySig="1" />
+        </PropertyLeafs> 
+        <RegInitializations> 
+          <RegInitialization signal="_SVAC_29_states" rhs="1000'b0" />
+          <RegInitialization signal="_SVAC_29_ended_reg" rhs="1'b0" />
+        </RegInitializations> 
+        <PropertyEncoding type="Deterministic" kind="positiveEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_29_ended_reg" />
+        </PropertyEncoding>
+      </Property>
+      <VariantInstance name="top_I2C.i_I2C_slave.assert_end2end" FileName="../RTL/bind_file.sva" LineNo="66">
+      </VariantInstance>
+    </ModuleVariant>
+  </Module>
+  <Module name="I2C_master_sva" DesignLang="Verilog" FileName="../RTL/I2C_master_sva.sva" LineNo="1">
+    <ModuleVariant name="I2C_master_sva"  CheckerModule="">
+      <Property name="assertion_m1_a" type="assert" kind="concurrent" InFunction="0" HasLocalVars="0" IsUnsupportedLocalVarAssume="0" PropLang="SVA" FileName="../RTL/I2C_master_sva.sva" LineNo="16" MultiAutomata="1" IsImplication="1">
+        <PropertySource><![CDATA[assertion_m1_a: assert property(m1_p) else $display("m1_p property failed!");
+
+]]></PropertySource>
+        <Clock>
+        <ClockSignal signal="clk" />
+        </Clock>
+        <DisableIff>
+          <DisableIffSignal signal="reset" />
+        </DisableIff>
+        <PropertyLeafs> 
+          <PropertyLeaf signal="clk" ClkEventSig="1" />
+          <PropertyLeaf signal="enable" PropertySig="1" AntecedentSig="1" />
+          <PropertyLeaf signal="present_state" PropertySig="1" AntecedentSig="1" ConsequentSig="1" />
+        </PropertyLeafs> 
+        <RegInitializations> 
+          <RegInitialization signal="_SVAC_1_states_0" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_1_ended_reg_0" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_1_ended_reg_1" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_1_states" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_1_ended_reg" rhs="1'b0" />
+        </RegInitializations> 
+        <PropertyEncoding type="Deterministic" kind="negativeAlways" IsTautology="0" >
+          <EndedSignal signal="_SVAC_1_ended_reg_0" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="vacuityEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_1_ended_reg_1" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="positiveEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_1_ended_reg" />
+        </PropertyEncoding>
+      </Property>
+      <Property name="assertion_m2_a" type="assert" kind="concurrent" InFunction="0" HasLocalVars="0" IsUnsupportedLocalVarAssume="0" PropLang="SVA" FileName="../RTL/I2C_master_sva.sva" LineNo="23" MultiAutomata="1" IsImplication="1">
+        <PropertySource><![CDATA[assertion_m2_a: assert property(m2_p) else $display("m2_p property failed!");
+
+]]></PropertySource>
+        <Clock>
+        <ClockSignal signal="clk" />
+        </Clock>
+        <DisableIff>
+          <DisableIffSignal signal="reset" />
+        </DisableIff>
+        <PropertyLeafs> 
+          <PropertyLeaf signal="clk" ClkEventSig="1" />
+          <PropertyLeaf signal="present_state" PropertySig="1" AntecedentSig="1" ConsequentSig="1" />
+        </PropertyLeafs> 
+        <RegInitializations> 
+          <RegInitialization signal="_SVAC_2_states_0" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_2_ended_reg_0" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_2_ended_reg_1" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_2_states" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_2_ended_reg" rhs="1'b0" />
+        </RegInitializations> 
+        <PropertyEncoding type="Deterministic" kind="negativeAlways" IsTautology="0" >
+          <EndedSignal signal="_SVAC_2_ended_reg_0" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="vacuityEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_2_ended_reg_1" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="positiveEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_2_ended_reg" />
+        </PropertyEncoding>
+      </Property>
+      <Property name="assertion_m3_a" type="assert" kind="concurrent" InFunction="0" HasLocalVars="0" IsUnsupportedLocalVarAssume="0" PropLang="SVA" FileName="../RTL/I2C_master_sva.sva" LineNo="30" MultiAutomata="1" IsImplication="1">
+        <PropertySource><![CDATA[assertion_m3_a: assert property(m3_p) else $display("m3_p property failed!");
+
+]]></PropertySource>
+        <Clock>
+        <ClockSignal signal="clk" />
+        </Clock>
+        <DisableIff>
+          <DisableIffSignal signal="reset" />
+        </DisableIff>
+        <PropertyLeafs> 
+          <PropertyLeaf signal="clk" ClkEventSig="1" />
+          <PropertyLeaf signal="count" PropertySig="1" AntecedentSig="1" />
+          <PropertyLeaf signal="present_state" PropertySig="1" AntecedentSig="1" ConsequentSig="1" />
+        </PropertyLeafs> 
+        <RegInitializations> 
+          <RegInitialization signal="_SVAC_3_states_0" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_3_ended_reg_0" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_3_ended_reg_1" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_3_states" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_3_ended_reg" rhs="1'b0" />
+        </RegInitializations> 
+        <PropertyEncoding type="Deterministic" kind="negativeAlways" IsTautology="0" >
+          <EndedSignal signal="_SVAC_3_ended_reg_0" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="vacuityEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_3_ended_reg_1" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="positiveEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_3_ended_reg" />
+        </PropertyEncoding>
+      </Property>
+      <Property name="assertion_m4_a" type="assert" kind="concurrent" InFunction="0" HasLocalVars="0" IsUnsupportedLocalVarAssume="0" PropLang="SVA" FileName="../RTL/I2C_master_sva.sva" LineNo="37" MultiAutomata="1" IsImplication="1">
+        <PropertySource><![CDATA[assertion_m4_a: assert property(m4_p) else $display("m4_p property failed!");
+
+]]></PropertySource>
+        <Clock>
+        <ClockSignal signal="clk" />
+        </Clock>
+        <DisableIff>
+          <DisableIffSignal signal="reset" />
+        </DisableIff>
+        <PropertyLeafs> 
+          <PropertyLeaf signal="clk" ClkEventSig="1" />
+          <PropertyLeaf signal="count" PropertySig="1" AntecedentSig="1" />
+          <PropertyLeaf signal="present_state" PropertySig="1" AntecedentSig="1" ConsequentSig="1" />
+        </PropertyLeafs> 
+        <RegInitializations> 
+          <RegInitialization signal="_SVAC_4_states_0" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_4_ended_reg_0" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_4_ended_reg_1" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_4_states" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_4_ended_reg" rhs="1'b0" />
+        </RegInitializations> 
+        <PropertyEncoding type="Deterministic" kind="negativeAlways" IsTautology="0" >
+          <EndedSignal signal="_SVAC_4_ended_reg_0" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="vacuityEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_4_ended_reg_1" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="positiveEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_4_ended_reg" />
+        </PropertyEncoding>
+      </Property>
+      <Property name="assertion_m5_a" type="assert" kind="concurrent" InFunction="0" HasLocalVars="0" IsUnsupportedLocalVarAssume="0" PropLang="SVA" FileName="../RTL/I2C_master_sva.sva" LineNo="44" MultiAutomata="1" IsImplication="1">
+        <PropertySource><![CDATA[assertion_m5_a: assert property(m5_p) else $display("m5_p property failed!");
+
+]]></PropertySource>
+        <Clock>
+        <ClockSignal signal="clk" />
+        </Clock>
+        <DisableIff>
+          <DisableIffSignal signal="reset" />
+        </DisableIff>
+        <PropertyLeafs> 
+          <PropertyLeaf signal="clk" ClkEventSig="1" />
+          <PropertyLeaf signal="present_state" PropertySig="1" AntecedentSig="1" ConsequentSig="1" />
+        </PropertyLeafs> 
+        <RegInitializations> 
+          <RegInitialization signal="_SVAC_5_states_0" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_5_ended_reg_0" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_5_ended_reg_1" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_5_states" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_5_ended_reg" rhs="1'b0" />
+        </RegInitializations> 
+        <PropertyEncoding type="Deterministic" kind="negativeAlways" IsTautology="0" >
+          <EndedSignal signal="_SVAC_5_ended_reg_0" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="vacuityEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_5_ended_reg_1" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="positiveEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_5_ended_reg" />
+        </PropertyEncoding>
+      </Property>
+      <Property name="assertion_m6_a" type="assert" kind="concurrent" InFunction="0" HasLocalVars="0" IsUnsupportedLocalVarAssume="0" PropLang="SVA" FileName="../RTL/I2C_master_sva.sva" LineNo="52" MultiAutomata="1" IsImplication="1">
+        <PropertySource><![CDATA[assertion_m6_a: assert property(m6_p) else $display("m6_p property failed!");
+
+]]></PropertySource>
+        <Clock>
+        <ClockSignal signal="clk" />
+        </Clock>
+        <DisableIff>
+          <DisableIffSignal signal="reset" />
+        </DisableIff>
+        <PropertyLeafs> 
+          <PropertyLeaf signal="clk" ClkEventSig="1" />
+          <PropertyLeaf signal="present_state" PropertySig="1" AntecedentSig="1" ConsequentSig="1" />
+        </PropertyLeafs> 
+        <RegInitializations> 
+          <RegInitialization signal="_SVAC_6_states_0" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_6_ended_reg_0" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_6_ended_reg_1" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_6_states" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_6_ended_reg" rhs="1'b0" />
+        </RegInitializations> 
+        <PropertyEncoding type="Deterministic" kind="negativeAlways" IsTautology="0" >
+          <EndedSignal signal="_SVAC_6_ended_reg_0" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="vacuityEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_6_ended_reg_1" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="positiveEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_6_ended_reg" />
+        </PropertyEncoding>
+      </Property>
+      <Property name="assertion_m7_a" type="assert" kind="concurrent" InFunction="0" HasLocalVars="0" IsUnsupportedLocalVarAssume="0" PropLang="SVA" FileName="../RTL/I2C_master_sva.sva" LineNo="59" MultiAutomata="1" IsImplication="1">
+        <PropertySource><![CDATA[assertion_m7_a: assert property(m7_p) else $display("m7_p property failed!");
+
+]]></PropertySource>
+        <Clock>
+        <ClockSignal signal="clk" />
+        </Clock>
+        <DisableIff>
+          <DisableIffSignal signal="reset" />
+        </DisableIff>
+        <PropertyLeafs> 
+          <PropertyLeaf signal="SDA" PropertySig="1" AntecedentSig="1" ConsequentSig="1" />
+          <PropertyLeaf signal="clk" ClkEventSig="1" />
+          <PropertyLeaf signal="present_state" PropertySig="1" AntecedentSig="1" />
+        </PropertyLeafs> 
+        <RegInitializations> 
+          <RegInitialization signal="_SVAC_7_ended_reg_0" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_7_ended_reg_1" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_7_ended_reg" rhs="1'b0" />
+        </RegInitializations> 
+        <PropertyEncoding type="Deterministic" kind="negativeAlways" IsTautology="0" >
+          <EndedSignal signal="_SVAC_7_ended_reg_0" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="vacuityEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_7_ended_reg_1" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="positiveEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_7_ended_reg" />
+        </PropertyEncoding>
+      </Property>
+      <Property name="assertion_m8_a" type="assert" kind="concurrent" InFunction="0" HasLocalVars="0" IsUnsupportedLocalVarAssume="0" PropLang="SVA" FileName="../RTL/I2C_master_sva.sva" LineNo="66" MultiAutomata="1" IsImplication="1">
+        <PropertySource><![CDATA[assertion_m8_a: assert property(m8_p) else $display("m8_p property failed!");
+
+]]></PropertySource>
+        <Clock>
+        <ClockSignal signal="clk" />
+        </Clock>
+        <DisableIff>
+          <DisableIffSignal signal="reset" />
+        </DisableIff>
+        <PropertyLeafs> 
+          <PropertyLeaf signal="SDA" PropertySig="1" AntecedentSig="1" ConsequentSig="1" />
+          <PropertyLeaf signal="clk" ClkEventSig="1" />
+          <PropertyLeaf signal="present_state" PropertySig="1" AntecedentSig="1" />
+        </PropertyLeafs> 
+        <RegInitializations> 
+          <RegInitialization signal="_SVAC_8_ended_reg_0" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_8_ended_reg_1" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_8_ended_reg" rhs="1'b0" />
+        </RegInitializations> 
+        <PropertyEncoding type="Deterministic" kind="negativeAlways" IsTautology="0" >
+          <EndedSignal signal="_SVAC_8_ended_reg_0" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="vacuityEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_8_ended_reg_1" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="positiveEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_8_ended_reg" />
+        </PropertyEncoding>
+      </Property>
+      <Property name="assertion_m9_a" type="assert" kind="concurrent" InFunction="0" HasLocalVars="0" IsUnsupportedLocalVarAssume="0" PropLang="SVA" FileName="../RTL/I2C_master_sva.sva" LineNo="73" MultiAutomata="1" IsImplication="1">
+        <PropertySource><![CDATA[assertion_m9_a: assert property(m9_p) else $display("m9_p property failed!");
+
+]]></PropertySource>
+        <Clock>
+        <ClockSignal signal="clk" />
+        </Clock>
+        <DisableIff>
+          <DisableIffSignal signal="reset" />
+        </DisableIff>
+        <PropertyLeafs> 
+          <PropertyLeaf signal="SCL" PropertySig="1" AntecedentSig="1" ConsequentSig="1" />
+          <PropertyLeaf signal="clk" ClkEventSig="1" />
+          <PropertyLeaf signal="present_state" PropertySig="1" AntecedentSig="1" />
+        </PropertyLeafs> 
+        <RegInitializations> 
+          <RegInitialization signal="_SVAC_9_ended_reg_0" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_9_ended_reg_1" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_9_ended_reg" rhs="1'b0" />
+        </RegInitializations> 
+        <PropertyEncoding type="Deterministic" kind="negativeAlways" IsTautology="0" >
+          <EndedSignal signal="_SVAC_9_ended_reg_0" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="vacuityEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_9_ended_reg_1" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="positiveEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_9_ended_reg" />
+        </PropertyEncoding>
+      </Property>
+      <VariantInstance name="top_I2C.i_I2C_master.assert_master" FileName="../RTL/bind_file.sva" LineNo="2">
+      </VariantInstance>
+    </ModuleVariant>
+  </Module>
+  <Module name="I2C_protocol_sva" DesignLang="Verilog" FileName="../RTL/I2C_protocol_sva.sv" LineNo="1">
+    <ModuleVariant name="I2C_protocol_sva"  CheckerModule="">
+      <Property name="unnamed$$_5" type="assert" kind="concurrent" InFunction="0" HasLocalVars="0" IsUnsupportedLocalVarAssume="0" PropLang="SVA" FileName="../RTL/I2C_protocol_sva.sv" LineNo="40" MultiAutomata="1" IsImplication="1">
+        <PropertySource><![CDATA[unnamed$$_5: assert property(p_sda_stable_when_scl_high) else $error("I2C: SDA changed while SCL was stable high (illegal).");
+
+]]></PropertySource>
+        <Clock>
+        <ClockSignal signal="clk" />
+        </Clock>
+        <DisableIff>
+          <DisableIffSignal signal="reset_n" />
+        </DisableIff>
+        <PropertyLeafs> 
+          <PropertyLeaf signal="SCL" PropertySig="1" AntecedentSig="1" />
+          <PropertyLeaf signal="SCL_prev" PropertySig="1" AntecedentSig="1" />
+          <PropertyLeaf signal="SDA" PropertySig="1" AntecedentSig="1" ConsequentSig="1" />
+          <PropertyLeaf signal="clk" ClkEventSig="1" />
+          <PropertyLeaf signal="start_detected" PropertySig="1" AntecedentSig="1" />
+          <PropertyLeaf signal="stop_detected" PropertySig="1" AntecedentSig="1" />
+        </PropertyLeafs> 
+        <RegInitializations> 
+          <RegInitialization signal="_SVAC_30_ended_reg_0" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_30_ended_reg_1" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_30_ended_reg" rhs="1'b0" />
+        </RegInitializations> 
+        <PropertyEncoding type="Deterministic" kind="negativeAlways" IsTautology="0" >
+          <EndedSignal signal="_SVAC_30_ended_reg_0" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="vacuityEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_30_ended_reg_1" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="positiveEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_30_ended_reg" />
+        </PropertyEncoding>
+      </Property>
+      <Property name="unnamed$$_6" type="cover" kind="concurrent" InFunction="0" HasLocalVars="0" IsUnsupportedLocalVarAssume="0" PropLang="SVA" FileName="../RTL/I2C_protocol_sva.sv" LineNo="62" MultiAutomata="1" IsImplication="1">
+        <PropertySource><![CDATA[unnamed$$_6: cover property(p_no_permanent_start);
+
+]]></PropertySource>
+        <Clock>
+        <ClockSignal signal="clk" />
+        <ClockSignal signal="clk" />
+        </Clock>
+        <DisableIff>
+          <DisableIffSignal signal="reset_n" />
+        </DisableIff>
+        <PropertyLeafs> 
+          <PropertyLeaf signal="clk" ClkEventSig="1" />
+          <PropertyLeaf signal="start_detected" PropertySig="1" AntecedentSig="1" ConsequentSig="1" />
+          <PropertyLeaf signal="stop_detected" PropertySig="1" AntecedentSig="1" ConsequentSig="1" />
+        </PropertyLeafs> 
+        <RegInitializations> 
+          <RegInitialization signal="_SVAC_31_ended_reg_0" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_31_ended_reg_1" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_31_states" rhs="2'b0" />
+          <RegInitialization signal="_SVAC_31_ended_reg" rhs="1'b0" />
+        </RegInitializations> 
+        <PropertyEncoding type="Deterministic" kind="negativeAlways" IsTautology="1" >
+          <EndedSignal signal="_SVAC_31_ended_reg_0" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="vacuityEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_31_ended_reg_1" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="positiveEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_31_ended_reg" />
+        </PropertyEncoding>
+      </Property>
+      <Property name="unnamed$$_7" type="cover" kind="concurrent" InFunction="0" HasLocalVars="0" IsUnsupportedLocalVarAssume="0" PropLang="SVA" FileName="../RTL/I2C_protocol_sva.sv" LineNo="65" MultiAutomata="1">
+        <PropertySource><![CDATA[unnamed$$_7: cover property(@(posedge clk) disable iff ((!reset_n)) start_detected);
+
+]]></PropertySource>
+        <Clock>
+        <ClockSignal signal="clk" />
+        </Clock>
+        <DisableIff>
+          <DisableIffSignal signal="reset_n" />
+        </DisableIff>
+        <PropertyLeafs> 
+          <PropertyLeaf signal="clk" ClkEventSig="1" />
+          <PropertyLeaf signal="start_detected" PropertySig="1" />
+        </PropertyLeafs> 
+        <RegInitializations> 
+          <RegInitialization signal="_SVAC_32_ended_reg" rhs="1'b0" />
+        </RegInitializations> 
+        <PropertyEncoding type="Deterministic" kind="positiveEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_32_ended_reg" />
+        </PropertyEncoding>
+      </Property>
+      <Property name="unnamed$$_8" type="cover" kind="concurrent" InFunction="0" HasLocalVars="0" IsUnsupportedLocalVarAssume="0" PropLang="SVA" FileName="../RTL/I2C_protocol_sva.sv" LineNo="66" MultiAutomata="1">
+        <PropertySource><![CDATA[unnamed$$_8: cover property(@(posedge clk) disable iff ((!reset_n)) stop_detected);
+
+]]></PropertySource>
+        <Clock>
+        <ClockSignal signal="clk" />
+        </Clock>
+        <DisableIff>
+          <DisableIffSignal signal="reset_n" />
+        </DisableIff>
+        <PropertyLeafs> 
+          <PropertyLeaf signal="clk" ClkEventSig="1" />
+          <PropertyLeaf signal="stop_detected" PropertySig="1" />
+        </PropertyLeafs> 
+        <RegInitializations> 
+          <RegInitialization signal="_SVAC_33_ended_reg" rhs="1'b0" />
+        </RegInitializations> 
+        <PropertyEncoding type="Deterministic" kind="positiveEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_33_ended_reg" />
+        </PropertyEncoding>
+      </Property>
+      <VariantInstance name="top_I2C.assert_protocol" FileName="../RTL/bind_file.sva" LineNo="56">
+      </VariantInstance>
+    </ModuleVariant>
+  </Module>
+  <Module name="I2C_slave_sva" DesignLang="Verilog" FileName="../RTL/I2C_slave_sva.sva" LineNo="1">
+    <ModuleVariant name="I2C_slave_sva"  CheckerModule="">
+      <Property name="assertion_s1_a" type="assert" kind="concurrent" InFunction="0" HasLocalVars="0" IsUnsupportedLocalVarAssume="0" PropLang="SVA" FileName="../RTL/I2C_slave_sva.sva" LineNo="20" MultiAutomata="1" IsImplication="1">
+        <PropertySource><![CDATA[assertion_s1_a: assert property(s1_p) else $display("s1_p property failed!");
+
+]]></PropertySource>
+        <Clock>
+        <ClockSignal signal="clk" />
+        </Clock>
+        <DisableIff>
+          <DisableIffSignal signal="reset_n" />
+        </DisableIff>
+        <PropertyLeafs> 
+          <PropertyLeaf signal="clk" ClkEventSig="1" />
+          <PropertyLeaf signal="present_state" PropertySig="1" AntecedentSig="1" ConsequentSig="1" />
+          <PropertyLeaf signal="start" PropertySig="1" AntecedentSig="1" />
+        </PropertyLeafs> 
+        <RegInitializations> 
+          <RegInitialization signal="_SVAC_10_states_0" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_10_ended_reg_0" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_10_ended_reg_1" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_10_states" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_10_ended_reg" rhs="1'b0" />
+        </RegInitializations> 
+        <PropertyEncoding type="Deterministic" kind="negativeAlways" IsTautology="0" >
+          <EndedSignal signal="_SVAC_10_ended_reg_0" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="vacuityEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_10_ended_reg_1" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="positiveEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_10_ended_reg" />
+        </PropertyEncoding>
+      </Property>
+      <Property name="assertion_s2_a" type="assert" kind="concurrent" InFunction="0" HasLocalVars="0" IsUnsupportedLocalVarAssume="0" PropLang="SVA" FileName="../RTL/I2C_slave_sva.sva" LineNo="27" MultiAutomata="1" IsImplication="1">
+        <PropertySource><![CDATA[assertion_s2_a: assert property(s2_p) else $display("s2_p property failed!");
+
+]]></PropertySource>
+        <Clock>
+        <ClockSignal signal="clk" />
+        </Clock>
+        <DisableIff>
+          <DisableIffSignal signal="reset_n" />
+        </DisableIff>
+        <PropertyLeafs> 
+          <PropertyLeaf signal="addr_count" PropertySig="1" AntecedentSig="1" />
+          <PropertyLeaf signal="clk" ClkEventSig="1" />
+          <PropertyLeaf signal="present_state" PropertySig="1" AntecedentSig="1" ConsequentSig="1" />
+        </PropertyLeafs> 
+        <RegInitializations> 
+          <RegInitialization signal="_SVAC_11_states_0" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_11_ended_reg_0" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_11_ended_reg_1" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_11_states" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_11_ended_reg" rhs="1'b0" />
+        </RegInitializations> 
+        <PropertyEncoding type="Deterministic" kind="negativeAlways" IsTautology="0" >
+          <EndedSignal signal="_SVAC_11_ended_reg_0" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="vacuityEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_11_ended_reg_1" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="positiveEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_11_ended_reg" />
+        </PropertyEncoding>
+      </Property>
+      <Property name="assertion_s3_a" type="assert" kind="concurrent" InFunction="0" HasLocalVars="0" IsUnsupportedLocalVarAssume="0" PropLang="SVA" FileName="../RTL/I2C_slave_sva.sva" LineNo="34" MultiAutomata="1" IsImplication="1">
+        <PropertySource><![CDATA[assertion_s3_a: assert property(s3_p) else $display("s3_p property failed!");
+
+]]></PropertySource>
+        <Clock>
+        <ClockSignal signal="clk" />
+        </Clock>
+        <DisableIff>
+          <DisableIffSignal signal="reset_n" />
+        </DisableIff>
+        <PropertyLeafs> 
+          <PropertyLeaf signal="addr_count" PropertySig="1" AntecedentSig="1" />
+          <PropertyLeaf signal="clk" ClkEventSig="1" />
+          <PropertyLeaf signal="present_state" PropertySig="1" AntecedentSig="1" ConsequentSig="1" />
+        </PropertyLeafs> 
+        <RegInitializations> 
+          <RegInitialization signal="_SVAC_12_states_0" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_12_ended_reg_0" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_12_ended_reg_1" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_12_states" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_12_ended_reg" rhs="1'b0" />
+        </RegInitializations> 
+        <PropertyEncoding type="Deterministic" kind="negativeAlways" IsTautology="0" >
+          <EndedSignal signal="_SVAC_12_ended_reg_0" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="vacuityEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_12_ended_reg_1" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="positiveEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_12_ended_reg" />
+        </PropertyEncoding>
+      </Property>
+      <Property name="assertion_s4_a" type="assert" kind="concurrent" InFunction="0" HasLocalVars="0" IsUnsupportedLocalVarAssume="0" PropLang="SVA" FileName="../RTL/I2C_slave_sva.sva" LineNo="41" MultiAutomata="1" IsImplication="1">
+        <PropertySource><![CDATA[assertion_s4_a: assert property(s4_p) else $display("s4_p property failed!");
+
+]]></PropertySource>
+        <Clock>
+        <ClockSignal signal="clk" />
+        </Clock>
+        <DisableIff>
+          <DisableIffSignal signal="reset_n" />
+        </DisableIff>
+        <PropertyLeafs> 
+          <PropertyLeaf signal="clk" ClkEventSig="1" />
+          <PropertyLeaf signal="present_state" PropertySig="1" AntecedentSig="1" ConsequentSig="1" />
+        </PropertyLeafs> 
+        <RegInitializations> 
+          <RegInitialization signal="_SVAC_13_states_0" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_13_ended_reg_0" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_13_ended_reg_1" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_13_states" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_13_ended_reg" rhs="1'b0" />
+        </RegInitializations> 
+        <PropertyEncoding type="Deterministic" kind="negativeAlways" IsTautology="0" >
+          <EndedSignal signal="_SVAC_13_ended_reg_0" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="vacuityEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_13_ended_reg_1" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="positiveEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_13_ended_reg" />
+        </PropertyEncoding>
+      </Property>
+      <Property name="assertion_s5_a" type="assert" kind="concurrent" InFunction="0" HasLocalVars="0" IsUnsupportedLocalVarAssume="0" PropLang="SVA" FileName="../RTL/I2C_slave_sva.sva" LineNo="50" MultiAutomata="1" IsImplication="1">
+        <PropertySource><![CDATA[assertion_s5_a: assert property(s5_p) else $display("s5_p property failed!");
+
+]]></PropertySource>
+        <Clock>
+        <ClockSignal signal="clk" />
+        </Clock>
+        <DisableIff>
+          <DisableIffSignal signal="reset_n" />
+        </DisableIff>
+        <PropertyLeafs> 
+          <PropertyLeaf signal="clk" ClkEventSig="1" />
+          <PropertyLeaf signal="illegal_addr" PropertySig="1" AntecedentSig="1" />
+          <PropertyLeaf signal="m_rd_wrn" PropertySig="1" AntecedentSig="1" />
+          <PropertyLeaf signal="present_state" PropertySig="1" AntecedentSig="1" ConsequentSig="1" />
+        </PropertyLeafs> 
+        <RegInitializations> 
+          <RegInitialization signal="_SVAC_14_states_0" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_14_ended_reg_0" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_14_ended_reg_1" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_14_states" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_14_ended_reg" rhs="1'b0" />
+        </RegInitializations> 
+        <PropertyEncoding type="Deterministic" kind="negativeAlways" IsTautology="0" >
+          <EndedSignal signal="_SVAC_14_ended_reg_0" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="vacuityEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_14_ended_reg_1" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="positiveEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_14_ended_reg" />
+        </PropertyEncoding>
+      </Property>
+      <Property name="assertion_s6_a" type="assert" kind="concurrent" InFunction="0" HasLocalVars="0" IsUnsupportedLocalVarAssume="0" PropLang="SVA" FileName="../RTL/I2C_slave_sva.sva" LineNo="58" MultiAutomata="1" IsImplication="1">
+        <PropertySource><![CDATA[assertion_s6_a: assert property(s6_p) else $display("s6_p property failed!");
+
+]]></PropertySource>
+        <Clock>
+        <ClockSignal signal="clk" />
+        </Clock>
+        <DisableIff>
+          <DisableIffSignal signal="reset_n" />
+        </DisableIff>
+        <PropertyLeafs> 
+          <PropertyLeaf signal="clk" ClkEventSig="1" />
+          <PropertyLeaf signal="m_rd_wrn" PropertySig="1" AntecedentSig="1" />
+          <PropertyLeaf signal="present_state" PropertySig="1" AntecedentSig="1" ConsequentSig="1" />
+          <PropertyLeaf signal="stop" PropertySig="1" AntecedentSig="1" />
+        </PropertyLeafs> 
+        <RegInitializations> 
+          <RegInitialization signal="_SVAC_15_states_0" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_15_ended_reg_0" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_15_ended_reg_1" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_15_states" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_15_ended_reg" rhs="1'b0" />
+        </RegInitializations> 
+        <PropertyEncoding type="Deterministic" kind="negativeAlways" IsTautology="0" >
+          <EndedSignal signal="_SVAC_15_ended_reg_0" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="vacuityEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_15_ended_reg_1" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="positiveEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_15_ended_reg" />
+        </PropertyEncoding>
+      </Property>
+      <Property name="assertion_s7_a" type="assert" kind="concurrent" InFunction="0" HasLocalVars="0" IsUnsupportedLocalVarAssume="0" PropLang="SVA" FileName="../RTL/I2C_slave_sva.sva" LineNo="66" MultiAutomata="1" IsImplication="1">
+        <PropertySource><![CDATA[assertion_s7_a: assert property(s7_p) else $display("s7_p property failed!");
+
+]]></PropertySource>
+        <Clock>
+        <ClockSignal signal="clk" />
+        </Clock>
+        <DisableIff>
+          <DisableIffSignal signal="reset_n" />
+        </DisableIff>
+        <PropertyLeafs> 
+          <PropertyLeaf signal="clk" ClkEventSig="1" />
+          <PropertyLeaf signal="m_rd_wrn" PropertySig="1" AntecedentSig="1" />
+          <PropertyLeaf signal="present_state" PropertySig="1" AntecedentSig="1" ConsequentSig="1" />
+          <PropertyLeaf signal="stop" PropertySig="1" AntecedentSig="1" />
+        </PropertyLeafs> 
+        <RegInitializations> 
+          <RegInitialization signal="_SVAC_16_states_0" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_16_ended_reg_0" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_16_ended_reg_1" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_16_states" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_16_ended_reg" rhs="1'b0" />
+        </RegInitializations> 
+        <PropertyEncoding type="Deterministic" kind="negativeAlways" IsTautology="0" >
+          <EndedSignal signal="_SVAC_16_ended_reg_0" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="vacuityEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_16_ended_reg_1" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="positiveEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_16_ended_reg" />
+        </PropertyEncoding>
+      </Property>
+      <Property name="assertion_s8_a" type="assert" kind="concurrent" InFunction="0" HasLocalVars="0" IsUnsupportedLocalVarAssume="0" PropLang="SVA" FileName="../RTL/I2C_slave_sva.sva" LineNo="74" MultiAutomata="1" IsImplication="1">
+        <PropertySource><![CDATA[assertion_s8_a: assert property(s8_p) else $display("s8_p property failed!");
+
+]]></PropertySource>
+        <Clock>
+        <ClockSignal signal="clk" />
+        </Clock>
+        <DisableIff>
+          <DisableIffSignal signal="reset_n" />
+        </DisableIff>
+        <PropertyLeafs> 
+          <PropertyLeaf signal="clk" ClkEventSig="1" />
+          <PropertyLeaf signal="data_count" PropertySig="1" AntecedentSig="1" />
+          <PropertyLeaf signal="present_state" PropertySig="1" AntecedentSig="1" ConsequentSig="1" />
+        </PropertyLeafs> 
+        <RegInitializations> 
+          <RegInitialization signal="_SVAC_17_states_0" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_17_ended_reg_0" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_17_ended_reg_1" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_17_states" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_17_ended_reg" rhs="1'b0" />
+        </RegInitializations> 
+        <PropertyEncoding type="Deterministic" kind="negativeAlways" IsTautology="0" >
+          <EndedSignal signal="_SVAC_17_ended_reg_0" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="vacuityEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_17_ended_reg_1" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="positiveEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_17_ended_reg" />
+        </PropertyEncoding>
+      </Property>
+      <Property name="assertion_s9_a" type="assert" kind="concurrent" InFunction="0" HasLocalVars="0" IsUnsupportedLocalVarAssume="0" PropLang="SVA" FileName="../RTL/I2C_slave_sva.sva" LineNo="82" MultiAutomata="1" IsImplication="1">
+        <PropertySource><![CDATA[assertion_s9_a: assert property(s9_p) else $display("s9_p property failed!");
+
+]]></PropertySource>
+        <Clock>
+        <ClockSignal signal="clk" />
+        </Clock>
+        <DisableIff>
+          <DisableIffSignal signal="reset_n" />
+        </DisableIff>
+        <PropertyLeafs> 
+          <PropertyLeaf signal="clk" ClkEventSig="1" />
+          <PropertyLeaf signal="data_count" PropertySig="1" AntecedentSig="1" />
+          <PropertyLeaf signal="present_state" PropertySig="1" AntecedentSig="1" ConsequentSig="1" />
+        </PropertyLeafs> 
+        <RegInitializations> 
+          <RegInitialization signal="_SVAC_18_states_0" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_18_ended_reg_0" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_18_ended_reg_1" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_18_states" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_18_ended_reg" rhs="1'b0" />
+        </RegInitializations> 
+        <PropertyEncoding type="Deterministic" kind="negativeAlways" IsTautology="0" >
+          <EndedSignal signal="_SVAC_18_ended_reg_0" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="vacuityEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_18_ended_reg_1" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="positiveEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_18_ended_reg" />
+        </PropertyEncoding>
+      </Property>
+      <Property name="assertion_s10_a" type="assert" kind="concurrent" InFunction="0" HasLocalVars="0" IsUnsupportedLocalVarAssume="0" PropLang="SVA" FileName="../RTL/I2C_slave_sva.sva" LineNo="90" MultiAutomata="1" IsImplication="1">
+        <PropertySource><![CDATA[assertion_s10_a: assert property(s10_p) else $display("s10_p property failed!");
+
+]]></PropertySource>
+        <Clock>
+        <ClockSignal signal="clk" />
+        </Clock>
+        <DisableIff>
+          <DisableIffSignal signal="reset_n" />
+        </DisableIff>
+        <PropertyLeafs> 
+          <PropertyLeaf signal="clk" ClkEventSig="1" />
+          <PropertyLeaf signal="present_state" PropertySig="1" AntecedentSig="1" ConsequentSig="1" />
+          <PropertyLeaf signal="stop" PropertySig="1" AntecedentSig="1" />
+        </PropertyLeafs> 
+        <RegInitializations> 
+          <RegInitialization signal="_SVAC_19_states_0" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_19_ended_reg_0" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_19_ended_reg_1" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_19_states" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_19_ended_reg" rhs="1'b0" />
+        </RegInitializations> 
+        <PropertyEncoding type="Deterministic" kind="negativeAlways" IsTautology="0" >
+          <EndedSignal signal="_SVAC_19_ended_reg_0" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="vacuityEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_19_ended_reg_1" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="positiveEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_19_ended_reg" />
+        </PropertyEncoding>
+      </Property>
+      <Property name="assertion_s11_a" type="assert" kind="concurrent" InFunction="0" HasLocalVars="0" IsUnsupportedLocalVarAssume="0" PropLang="SVA" FileName="../RTL/I2C_slave_sva.sva" LineNo="98" MultiAutomata="1" IsImplication="1">
+        <PropertySource><![CDATA[assertion_s11_a: assert property(s11_p) else $display("s11_p property failed!");
+
+]]></PropertySource>
+        <Clock>
+        <ClockSignal signal="clk" />
+        </Clock>
+        <DisableIff>
+          <DisableIffSignal signal="reset_n" />
+        </DisableIff>
+        <PropertyLeafs> 
+          <PropertyLeaf signal="$unit::ADDR_WIDTH" PropertySig="1" AntecedentSig="1" />
+          <PropertyLeaf signal="addr_count" PropertySig="1" AntecedentSig="1" ConsequentSig="1" />
+          <PropertyLeaf signal="clk" ClkEventSig="1" />
+          <PropertyLeaf signal="present_state" PropertySig="1" AntecedentSig="1" />
+        </PropertyLeafs> 
+        <RegInitializations> 
+          <RegInitialization signal="_SVAC_20_states_0" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_20_ended_reg_0" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_20_ended_reg_1" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_20_states" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_20_ended_reg" rhs="1'b0" />
+        </RegInitializations> 
+        <PropertyEncoding type="Deterministic" kind="negativeAlways" IsTautology="0" >
+          <EndedSignal signal="_SVAC_20_ended_reg_0" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="vacuityEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_20_ended_reg_1" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="positiveEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_20_ended_reg" />
+        </PropertyEncoding>
+      </Property>
+      <Property name="assertion_s12_a" type="assert" kind="concurrent" InFunction="0" HasLocalVars="0" IsUnsupportedLocalVarAssume="0" PropLang="SVA" FileName="../RTL/I2C_slave_sva.sva" LineNo="108" MultiAutomata="1" IsImplication="1">
+        <PropertySource><![CDATA[assertion_s12_a: assert property(s12_p) else $display("s12_p property failed!");
+
+]]></PropertySource>
+        <Clock>
+        <ClockSignal signal="clk" />
+        </Clock>
+        <DisableIff>
+          <DisableIffSignal signal="reset_n" />
+        </DisableIff>
+        <PropertyLeafs> 
+          <PropertyLeaf signal="ACK" PropertySig="1" AntecedentSig="1" ConsequentSig="1" />
+          <PropertyLeaf signal="clk" ClkEventSig="1" />
+          <PropertyLeaf signal="illegal_addr" PropertySig="1" AntecedentSig="1" />
+          <PropertyLeaf signal="present_state" PropertySig="1" AntecedentSig="1" />
+        </PropertyLeafs> 
+        <RegInitializations> 
+          <RegInitialization signal="_SVAC_21_ended_reg_0" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_21_ended_reg_1" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_21_ended_reg" rhs="1'b0" />
+        </RegInitializations> 
+        <PropertyEncoding type="Deterministic" kind="negativeAlways" IsTautology="0" >
+          <EndedSignal signal="_SVAC_21_ended_reg_0" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="vacuityEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_21_ended_reg_1" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="positiveEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_21_ended_reg" />
+        </PropertyEncoding>
+      </Property>
+      <Property name="assertion_s13_a" type="assert" kind="concurrent" InFunction="0" HasLocalVars="0" IsUnsupportedLocalVarAssume="0" PropLang="SVA" FileName="../RTL/I2C_slave_sva.sva" LineNo="117" MultiAutomata="1" IsImplication="1">
+        <PropertySource><![CDATA[assertion_s13_a: assert property(s13_p) else $display("s13_p property failed!");
+
+]]></PropertySource>
+        <Clock>
+        <ClockSignal signal="clk" />
+        </Clock>
+        <DisableIff>
+          <DisableIffSignal signal="reset_n" />
+        </DisableIff>
+        <PropertyLeafs> 
+          <PropertyLeaf signal="clk" ClkEventSig="1" />
+          <PropertyLeaf signal="done" PropertySig="1" AntecedentSig="1" ConsequentSig="1" />
+          <PropertyLeaf signal="illegal_addr" PropertySig="1" AntecedentSig="1" />
+          <PropertyLeaf signal="m_rd_wrn" PropertySig="1" AntecedentSig="1" />
+          <PropertyLeaf signal="present_state" PropertySig="1" AntecedentSig="1" />
+        </PropertyLeafs> 
+        <RegInitializations> 
+          <RegInitialization signal="_SVAC_22_ended_reg_0" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_22_ended_reg_1" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_22_ended_reg" rhs="1'b0" />
+        </RegInitializations> 
+        <PropertyEncoding type="Deterministic" kind="negativeAlways" IsTautology="0" >
+          <EndedSignal signal="_SVAC_22_ended_reg_0" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="vacuityEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_22_ended_reg_1" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="positiveEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_22_ended_reg" />
+        </PropertyEncoding>
+      </Property>
+      <VariantInstance name="top_I2C.i_I2C_slave.assert_slave" FileName="../RTL/bind_file.sva" LineNo="22">
+      </VariantInstance>
+    </ModuleVariant>
+  </Module>
+  <Module name="shift_register_sva" DesignLang="Verilog" FileName="../RTL/shift_register_sva.sva" LineNo="1">
+    <ModuleVariant name="shift_register_sva"  CheckerModule="">
+      <Property name="assertion_sr1_a" type="assert" kind="concurrent" InFunction="0" HasLocalVars="0" IsUnsupportedLocalVarAssume="0" PropLang="SVA" FileName="../RTL/shift_register_sva.sva" LineNo="16" MultiAutomata="1" IsImplication="1">
+        <PropertySource><![CDATA[assertion_sr1_a: assert property(sr1_p) else $display("sr1_p property failed!");
+
+]]></PropertySource>
+        <Clock>
+        <ClockSignal signal="Clock" />
+        </Clock>
+        <DisableIff>
+          <DisableIffSignal signal="Clear" />
+        </DisableIff>
+        <PropertyLeafs> 
+          <PropertyLeaf signal="Clock" ClkEventSig="1" />
+          <PropertyLeaf signal="Q" PropertySig="1" AntecedentSig="1" ConsequentSig="1" />
+          <PropertyLeaf signal="S" PropertySig="1" AntecedentSig="1" />
+        </PropertyLeafs> 
+        <RegInitializations> 
+          <RegInitialization signal="_SVAC_23_states_0" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_23_ended_reg_0" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_23_ended_reg_1" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_23_states" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_23_ended_reg" rhs="1'b0" />
+        </RegInitializations> 
+        <PropertyEncoding type="Deterministic" kind="negativeAlways" IsTautology="0" >
+          <EndedSignal signal="_SVAC_23_ended_reg_0" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="vacuityEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_23_ended_reg_1" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="positiveEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_23_ended_reg" />
+        </PropertyEncoding>
+      </Property>
+      <Property name="assertion_sr2_a" type="assert" kind="concurrent" InFunction="0" HasLocalVars="0" IsUnsupportedLocalVarAssume="0" PropLang="SVA" FileName="../RTL/shift_register_sva.sva" LineNo="24" MultiAutomata="1" IsImplication="1">
+        <PropertySource><![CDATA[assertion_sr2_a: assert property(sr2_p) else $display("sr2_p property failed!");
+
+]]></PropertySource>
+        <Clock>
+        <ClockSignal signal="Clock" />
+        </Clock>
+        <DisableIff>
+          <DisableIffSignal signal="Clear" />
+        </DisableIff>
+        <PropertyLeafs> 
+          <PropertyLeaf signal="Clock" ClkEventSig="1" />
+          <PropertyLeaf signal="D" PropertySig="1" AntecedentSig="1" ConsequentSig="1" />
+          <PropertyLeaf signal="Q" PropertySig="1" AntecedentSig="1" ConsequentSig="1" />
+          <PropertyLeaf signal="S" PropertySig="1" AntecedentSig="1" />
+        </PropertyLeafs> 
+        <RegInitializations> 
+          <RegInitialization signal="_SVAC_24_states_0" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_24_ended_reg_0" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_24_ended_reg_1" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_24_states" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_24_ended_reg" rhs="1'b0" />
+        </RegInitializations> 
+        <PropertyEncoding type="Deterministic" kind="negativeAlways" IsTautology="0" >
+          <EndedSignal signal="_SVAC_24_ended_reg_0" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="vacuityEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_24_ended_reg_1" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="positiveEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_24_ended_reg" />
+        </PropertyEncoding>
+      </Property>
+      <Property name="assertion_sr3_a" type="assert" kind="concurrent" InFunction="0" HasLocalVars="0" IsUnsupportedLocalVarAssume="0" PropLang="SVA" FileName="../RTL/shift_register_sva.sva" LineNo="32" MultiAutomata="1" IsImplication="1">
+        <PropertySource><![CDATA[assertion_sr3_a: assert property(sr3_p) else $display("sr3_p property failed!");
+
+]]></PropertySource>
+        <Clock>
+        <ClockSignal signal="Clock" />
+        </Clock>
+        <DisableIff>
+          <DisableIffSignal signal="Clear" />
+        </DisableIff>
+        <PropertyLeafs> 
+          <PropertyLeaf signal="Clock" ClkEventSig="1" />
+          <PropertyLeaf signal="Q" PropertySig="1" AntecedentSig="1" ConsequentSig="1" />
+          <PropertyLeaf signal="S" PropertySig="1" AntecedentSig="1" />
+        </PropertyLeafs> 
+        <RegInitializations> 
+          <RegInitialization signal="_SVAC_25_states_0" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_25_ended_reg_0" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_25_ended_reg_1" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_25_states" rhs="1'b0" />
+          <RegInitialization signal="_SVAC_25_ended_reg" rhs="1'b0" />
+        </RegInitializations> 
+        <PropertyEncoding type="Deterministic" kind="negativeAlways" IsTautology="0" >
+          <EndedSignal signal="_SVAC_25_ended_reg_0" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="vacuityEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_25_ended_reg_1" />
+        </PropertyEncoding>
+        <PropertyEncoding type="Deterministic" kind="positiveEventually" IsTautology="0" >
+          <EndedSignal signal="_SVAC_25_ended_reg" />
+        </PropertyEncoding>
+      </Property>
+      <VariantInstance name="top_I2C.i_SR.assert_sr" FileName="../RTL/bind_file.sva" LineNo="43">
+      </VariantInstance>
+    </ModuleVariant>
+  </Module>
+</ICD>

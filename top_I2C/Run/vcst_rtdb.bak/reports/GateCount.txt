@@ -1,0 +1,10 @@
+# Gate Counts 
+Number of Flat Instances = 11948
+Number of Operator = 11946
+Number of Libcells = 0
+Number of Black-Box Instances = 2
+Number of FlipFlop BitWise = 4343
+Number of Latch Bitwise = 17
+Number of Nand BitWise = 22
+Number of Comb logic = 6466
+

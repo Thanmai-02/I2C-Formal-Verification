@@ -1,0 +1,38 @@
+<?xml version="1.0"?>
+<aep_glitch_detect />
+<aep_clock_trigger_detect>
+	<aep name="AT:i_I2C_slave.start__MD_1">
+		<ff name="i_I2C_slave.start__MD_1" visible="1" />
+		<ff name="i_I2C_slave.stop__MD_1" visible="1" />
+	</aep>
+	<aep name="AT:i_I2C_slave.start__MD_2">
+		<ff name="i_I2C_slave.start__MD_2" visible="1" />
+		<ff name="i_I2C_slave.stop__MD_2" visible="1" />
+	</aep>
+</aep_clock_trigger_detect>
+<aep_reset_detect>
+	<aep name="AR:i_SR.DFFInstance[0].m.Q" alwaysActive="0">
+		<ff name="i_SR.DFFInstance[0].m.Q" visible="1" />
+		<ff name="i_SR.DFFInstance[1].m.Q" visible="1" />
+		<ff name="i_SR.DFFInstance[2].m.Q" visible="1" />
+		<ff name="i_SR.DFFInstance[3].m.Q" visible="1" />
+		<ff name="i_SR.DFFInstance[4].m.Q" visible="1" />
+		<ff name="i_SR.DFFInstance[5].m.Q" visible="1" />
+		<ff name="i_SR.DFFInstance[6].m.Q" visible="1" />
+		<ff name="i_SR.DFFInstance[7].m.Q" visible="1" />
+		<ff name="i_I2C_master.cover_master.prev_state" visible="1" />
+		<ff name="i_I2C_master.cover_master.rep_start_event" visible="1" />
+		<ff name="i_I2C_master.u_i2c_master_cov.prev_state" visible="1" />
+		<ff name="i_I2C_master.u_i2c_master_cov.rep_start_event" visible="1" />
+		<ff name="assert_protocol.SCL_prev" visible="1" />
+		<ff name="assert_protocol.SDA_prev" visible="1" />
+	</aep>
+</aep_reset_detect>
+<aep_maxiter_comb>
+	<sccs />
+</aep_maxiter_comb>
+<aep_maxiter_seq>
+	<sccs />
+</aep_maxiter_seq>
+<false_risk_signals />
+<true_risk_signals />

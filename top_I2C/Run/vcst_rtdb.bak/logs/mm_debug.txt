@@ -1,0 +1,29 @@
+2026-12-09 00:10:37:1796803837321 | INFO  | Process Limits
+	 Virual Memory -> 65536 MB
+	 Time Limit -> no limit
+	 Stack Size -> no limit
+	 Data Segment -> no limit
+	 File Size -> no limit
+	 Lock Limit -> no limit
+	 CPU Time Limit -> no limit
+	 RSS  -> no limit
+	 Threads  -> 254949 
+Available Cores : 32
+SystemInfo : totalram=63781.7 freeram=45654.3 sharedram=1293.27 bufferram=0 totalswap=0 freeswap=0 procs= 1244
+
+2026-12-09 00:10:37:1796803837395 | INFO  | Share License key => 961032524315214765 for master run  Old Key => 961032524315214765
+2026-12-09 00:10:37:1796803837820 | INFO  | registerSyncPoint: check_cdc cmdPtr: 0x30d38000
+2026-12-09 00:10:37:1796803837820 | INFO  | registerSyncPoint: check_glitch cmdPtr: 0x30d42000
+2026-12-09 00:10:37:1796803837820 | INFO  | registerSyncPoint: check_hazard cmdPtr: 0x30d42490
+2026-12-09 00:10:37:1796803837820 | INFO  | registerSyncPoint: check_rdc cmdPtr: 0x1711f980
+2026-12-09 00:10:37:1796803837820 | INFO  | registerSyncPoint: finish_distributed_run cmdPtr: 0x30bab400
+2026-12-09 00:10:37:1796803837821 | INFO  | registerSyncPoint: sync_active_scenarios cmdPtr: 0x317d3298
+2026-12-09 00:10:37:1796803837821 | INFO  | registerSyncPoint: write_abstract_model cmdPtr: 0x31790000
+2026-12-09 00:10:37:1796803837821 | INFO  | registerSyncPoint: write_constr_abstract_model cmdPtr: 0x30d6a000
+2026-12-09 00:10:37:1796803837821 | INFO  | Trigger point for reading scenarioSpecific/common files: check_hazard
+2026-12-09 00:10:37:1796803837821 | INFO  | Trigger point for reading scenarioSpecific/common files: check_rdc
+2026-12-09 00:10:37:1796803837821 | INFO  | Trigger point for reading scenarioSpecific/common files: check_cdc
+2026-12-09 00:10:37:1796803837821 | INFO  | Trigger point for reading scenarioSpecific/common files: check_glitch
+2026-12-09 00:10:39:1796803839342 | INFO  | restoreDesignForChildModes child: 0  designShare: 0 isDesignReadProcess: 0 designExists:0
+2026-12-09 00:10:39:1796803839342 | INFO  | .. don't restore design
+2026-12-09 00:10:44:1796803844281 | INFO  | saveDesignForChildModes: MM not enabled

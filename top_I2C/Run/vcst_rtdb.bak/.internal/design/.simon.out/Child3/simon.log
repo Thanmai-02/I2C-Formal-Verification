@@ -1,0 +1,15 @@
+
+Warning-[SM_MLAC] Modelling latched logic for always_comb
+../RTL/I2C_master.sv, 76
+  Modelling latched logic for always_comb for signal 'addr'.
+
+
+Warning-[SM_MLAC] Modelling latched logic for always_comb
+../RTL/I2C_master.sv, 76
+  Modelling latched logic for always_comb for signal 'data'.
+
+
+Warning-[SM_MLAC] Modelling latched logic for always_comb
+../RTL/I2C_master.sv, 76
+  Modelling latched logic for always_comb for signal 'wr_rdn_en'.
+

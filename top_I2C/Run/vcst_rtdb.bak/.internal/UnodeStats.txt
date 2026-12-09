@@ -1,0 +1,2 @@
+STATS:: before Verdi Load Design:  :  M=994.062mb, T=0s
+STATS:: after Verdi Load Design:  :  M=1002.066mb, T=1.000s

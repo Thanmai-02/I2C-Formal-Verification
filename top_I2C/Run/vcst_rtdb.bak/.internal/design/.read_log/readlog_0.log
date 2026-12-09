@@ -1,0 +1,298 @@
+BEGIN_VIOLATION
+RULE_NAME:SV_CFEA
+FILE_NAME:../RTL/design_defines.vh
+LINE_NUMBER:24
+VCS_SEVERITY:Warning
+MESSAGE:  Value must be assigned to at least the first ENUM in a set. VCST_RETMODULE:_vcs_unit__1
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:SV_CFEAA
+FILE_NAME:../RTL/design_defines.vh
+LINE_NUMBER:24
+VCS_SEVERITY:Warning
+MESSAGE:  Value must be assigned to all ENUM in a set. MODULE:_vcs_unit__1
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:SV_CFEA
+FILE_NAME:../RTL/design_defines.vh
+LINE_NUMBER:36
+VCS_SEVERITY:Warning
+MESSAGE:  Value must be assigned to at least the first ENUM in a set. VCST_RETMODULE:_vcs_unit__1
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:SV_CFEAA
+FILE_NAME:../RTL/design_defines.vh
+LINE_NUMBER:36
+VCS_SEVERITY:Warning
+MESSAGE:  Value must be assigned to all ENUM in a set. MODULE:_vcs_unit__1
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:SV_CFEA
+FILE_NAME:../RTL/I2C_package.sv
+LINE_NUMBER:26
+VCS_SEVERITY:Warning
+MESSAGE:  Value must be assigned to at least the first ENUM in a set. VCST_RETMODULE:i2c_package
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:SV_CFEAA
+FILE_NAME:../RTL/I2C_package.sv
+LINE_NUMBER:26
+VCS_SEVERITY:Warning
+MESSAGE:  Value must be assigned to all ENUM in a set. MODULE:i2c_package
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:SM_BB_LIST
+VCS_SEVERITY:Warning
+MESSAGE:  List of modules in design which are blackboxed by tool/user (1): VCST_RETI2C_slave_cov
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:SM_UST
+FILE_NAME:../RTL/I2C_master_sva.sva
+LINE_NUMBER:17
+VCS_SEVERITY:Warning
+MESSAGE:  Unsupported system task &apos;$display&apos; will be ignored for synthesis
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:SM_UST
+FILE_NAME:../RTL/I2C_master_sva.sva
+LINE_NUMBER:24
+VCS_SEVERITY:Warning
+MESSAGE:  Unsupported system task &apos;$display&apos; will be ignored for synthesis
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:SM_UST
+FILE_NAME:../RTL/I2C_master_sva.sva
+LINE_NUMBER:31
+VCS_SEVERITY:Warning
+MESSAGE:  Unsupported system task &apos;$display&apos; will be ignored for synthesis
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:SM_UST
+FILE_NAME:../RTL/I2C_master_sva.sva
+LINE_NUMBER:38
+VCS_SEVERITY:Warning
+MESSAGE:  Unsupported system task &apos;$display&apos; will be ignored for synthesis
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:SM_UST
+FILE_NAME:../RTL/I2C_master_sva.sva
+LINE_NUMBER:45
+VCS_SEVERITY:Warning
+MESSAGE:  Unsupported system task &apos;$display&apos; will be ignored for synthesis
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:SM_UST
+FILE_NAME:../RTL/I2C_master_sva.sva
+LINE_NUMBER:53
+VCS_SEVERITY:Warning
+MESSAGE:  Unsupported system task &apos;$display&apos; will be ignored for synthesis
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:SM_UST
+FILE_NAME:../RTL/I2C_master_sva.sva
+LINE_NUMBER:60
+VCS_SEVERITY:Warning
+MESSAGE:  Unsupported system task &apos;$display&apos; will be ignored for synthesis
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:SM_UST
+FILE_NAME:../RTL/I2C_master_sva.sva
+LINE_NUMBER:67
+VCS_SEVERITY:Warning
+MESSAGE:  Unsupported system task &apos;$display&apos; will be ignored for synthesis
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:SM_UST
+FILE_NAME:../RTL/I2C_master_sva.sva
+LINE_NUMBER:74
+VCS_SEVERITY:Warning
+MESSAGE:  Unsupported system task &apos;$display&apos; will be ignored for synthesis
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:SM_UST
+FILE_NAME:../RTL/shift_register_sva.sva
+LINE_NUMBER:17
+VCS_SEVERITY:Warning
+MESSAGE:  Unsupported system task &apos;$display&apos; will be ignored for synthesis
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:SM_UST
+FILE_NAME:../RTL/shift_register_sva.sva
+LINE_NUMBER:25
+VCS_SEVERITY:Warning
+MESSAGE:  Unsupported system task &apos;$display&apos; will be ignored for synthesis
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:SM_UST
+FILE_NAME:../RTL/shift_register_sva.sva
+LINE_NUMBER:33
+VCS_SEVERITY:Warning
+MESSAGE:  Unsupported system task &apos;$display&apos; will be ignored for synthesis
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:SM_UST
+FILE_NAME:../RTL/I2C_protocol_sva.sv
+LINE_NUMBER:41
+VCS_SEVERITY:Warning
+MESSAGE:  Unsupported system task &apos;$error&apos; will be ignored for synthesis
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:SM_EMPTY_DU
+FILE_NAME:../RTL/I2C_coverage.sv
+LINE_NUMBER:61
+VCS_SEVERITY:Note
+MESSAGE:  Module/Entity &apos;I2C_slave_cov&apos; is marked as a blackbox because it is empty
+END_VIOLATION
+
+
+BEGIN_VIOLATION
+RULE_NAME:SM_UST
+FILE_NAME:../RTL/I2C_slave_sva.sva
+LINE_NUMBER:21
+VCS_SEVERITY:Warning
+MESSAGE:  Unsupported system task &apos;$display&apos; will be ignored for synthesis
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:SM_UST
+FILE_NAME:../RTL/I2C_slave_sva.sva
+LINE_NUMBER:28
+VCS_SEVERITY:Warning
+MESSAGE:  Unsupported system task &apos;$display&apos; will be ignored for synthesis
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:SM_UST
+FILE_NAME:../RTL/I2C_slave_sva.sva
+LINE_NUMBER:35
+VCS_SEVERITY:Warning
+MESSAGE:  Unsupported system task &apos;$display&apos; will be ignored for synthesis
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:SM_UST
+FILE_NAME:../RTL/I2C_slave_sva.sva
+LINE_NUMBER:42
+VCS_SEVERITY:Warning
+MESSAGE:  Unsupported system task &apos;$display&apos; will be ignored for synthesis
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:SM_UST
+FILE_NAME:../RTL/I2C_slave_sva.sva
+LINE_NUMBER:51
+VCS_SEVERITY:Warning
+MESSAGE:  Unsupported system task &apos;$display&apos; will be ignored for synthesis
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:SM_UST
+FILE_NAME:../RTL/I2C_slave_sva.sva
+LINE_NUMBER:59
+VCS_SEVERITY:Warning
+MESSAGE:  Unsupported system task &apos;$display&apos; will be ignored for synthesis
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:SM_UST
+FILE_NAME:../RTL/I2C_slave_sva.sva
+LINE_NUMBER:67
+VCS_SEVERITY:Warning
+MESSAGE:  Unsupported system task &apos;$display&apos; will be ignored for synthesis
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:SM_UST
+FILE_NAME:../RTL/I2C_slave_sva.sva
+LINE_NUMBER:75
+VCS_SEVERITY:Warning
+MESSAGE:  Unsupported system task &apos;$display&apos; will be ignored for synthesis
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:SM_UST
+FILE_NAME:../RTL/I2C_slave_sva.sva
+LINE_NUMBER:83
+VCS_SEVERITY:Warning
+MESSAGE:  Unsupported system task &apos;$display&apos; will be ignored for synthesis
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:SM_UST
+FILE_NAME:../RTL/I2C_slave_sva.sva
+LINE_NUMBER:91
+VCS_SEVERITY:Warning
+MESSAGE:  Unsupported system task &apos;$display&apos; will be ignored for synthesis
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:SM_UST
+FILE_NAME:../RTL/I2C_slave_sva.sva
+LINE_NUMBER:99
+VCS_SEVERITY:Warning
+MESSAGE:  Unsupported system task &apos;$display&apos; will be ignored for synthesis
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:SM_UST
+FILE_NAME:../RTL/I2C_slave_sva.sva
+LINE_NUMBER:109
+VCS_SEVERITY:Warning
+MESSAGE:  Unsupported system task &apos;$display&apos; will be ignored for synthesis
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:SM_UST
+FILE_NAME:../RTL/I2C_slave_sva.sva
+LINE_NUMBER:118
+VCS_SEVERITY:Warning
+MESSAGE:  Unsupported system task &apos;$display&apos; will be ignored for synthesis
+END_VIOLATION
+
+
+
+BEGIN_VIOLATION
+RULE_NAME:SM_MLAC
+FILE_NAME:../RTL/I2C_master.sv
+LINE_NUMBER:76
+VCS_SEVERITY:Warning
+MESSAGE:  Modelling latched logic for always_comb for signal &apos;addr&apos;.
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:SM_MLAC
+FILE_NAME:../RTL/I2C_master.sv
+LINE_NUMBER:76
+VCS_SEVERITY:Warning
+MESSAGE:  Modelling latched logic for always_comb for signal &apos;data&apos;.
+END_VIOLATION
+
+BEGIN_VIOLATION
+RULE_NAME:SM_MLAC
+FILE_NAME:../RTL/I2C_master.sv
+LINE_NUMBER:76
+VCS_SEVERITY:Warning
+MESSAGE:  Modelling latched logic for always_comb for signal &apos;wr_rdn_en&apos;.
+END_VIOLATION
+
+

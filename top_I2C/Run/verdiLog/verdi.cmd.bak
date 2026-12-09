@@ -1,0 +1,99 @@
+verdiWindowWorkMode -win $_Verdi_1 -formalVerification
+verdiDockWidgetDisplay -dock windowDock_vcstConsole_2
+srcSetPreference -vcstOpts \
+           {-demo -file run.tcl -prompt vcf -fmode _default -new_verdi_comm}
+verdiSetActWin -dock widgetDock_MTB_SOURCE_TAB_1
+verdiSetActWin -win $_vcstConsole_2
+schSetVCSTDelimiter -VHDLGenDelim "."
+schUnifiedNetList
+schSetVCSTDelimiter -hierDelim "."
+srcSetXpropOption "tmerge"
+wvSetPreference -overwrite off
+wvSetPreference -getAllSignal off
+simSetSimulator "-vcssv" -exec \
+           "/home/bhanusai/common/Desktop/ECE506-Project_Fall2026/top_I2C/Run/vcst_rtdb/.internal/design/simv" \
+           -args
+debImport "-simflow" "-smart_load_kdb" "-dbdir" \
+          "/home/bhanusai/common/Desktop/ECE506-Project_Fall2026/top_I2C/Run/vcst_rtdb/.internal/design/simv.daidir" \
+          -autoalias
+srcSetPreference -tabNum 16
+srcSetBlackbox -delim . -inst "top_I2C.i_I2C_slave.cover_slave" \
+           "top_I2C.i_I2C_slave.u_i2c_slave_cov"
+debLoadUserDefinedFile \
+           /home/bhanusai/common/Desktop/ECE506-Project_Fall2026/top_I2C/Run/vcst_rtdb/.internal/verdi/constant.uddb
+srcSetOptions -userAnnot on -win $_nTrace1 -field 2
+opVerdiComponents -xmlstr \
+           "<Command delimiter=\"/\" name=\"schSession\">
+<HighlightObjs clear=\"true\"/>
+</Command>
+"
+opVerdiComponents -xmlstr \
+           "<Command delimiter=\"/\" name=\"schSession\">
+<HighlightObjs>
+<H_Nets>
+<H_Net name=\"top_I2C/reset_n\" text=\"C:1\" color=\"2\"/>
+</H_Nets>
+</HighlightObjs>
+</Command>
+"
+verdiSetActWin -dock widgetDock_<Message>
+verdiSetActWin -win $_vcstConsole_2
+srcHierTreeSort -win $_nTrace1 -hierAscending
+verdiSetActWin -dock widgetDock_<Inst._Tree>
+srcHierTreeSort -win $_nTrace1 -hierDescending
+verdiWindowSaveUserLayout -win $_Verdi_1 "UserRestart_1"
+verdiVcstRestartShellApp
+verdiSetActWin -dock widgetDock_VCF:GoalList
+verdiWindowRestoreUserLayout -win $_Verdi_1 "UserRestart_1"
+verdiSetActWin -win $_vcstConsole_2
+schSetVCSTDelimiter -VHDLGenDelim "."
+schUnifiedNetList
+schSetVCSTDelimiter -hierDelim "."
+srcSetXpropOption "tmerge"
+wvSetPreference -overwrite off
+wvSetPreference -getAllSignal off
+simSetSimulator "-vcssv" -exec \
+           "/home/bhanusai/common/Desktop/ECE506-Project_Fall2026/top_I2C/Run/vcst_rtdb/.internal/design/simv" \
+           -args
+debImport "-simflow" "-smart_load_kdb" "-dbdir" \
+          "/home/bhanusai/common/Desktop/ECE506-Project_Fall2026/top_I2C/Run/vcst_rtdb/.internal/design/simv.daidir" \
+          -autoalias
+srcSetPreference -tabNum 16
+verdiDockWidgetHide -dock widgetDock_<Inst._Tree>
+srcSetBlackbox -delim . -inst "top_I2C.i_I2C_slave.cover_slave" \
+           "top_I2C.i_I2C_slave.u_i2c_slave_cov"
+verdiDockWidgetHide -dock widgetDock_MTB_SOURCE_TAB_1
+debLoadUserDefinedFile \
+           /home/bhanusai/common/Desktop/ECE506-Project_Fall2026/top_I2C/Run/vcst_rtdb/.internal/verdi/constant.uddb
+srcSetOptions -userAnnot on -win $_nTrace1 -field 2
+opVerdiComponents -xmlstr \
+           "<Command delimiter=\"/\" name=\"schSession\">
+<HighlightObjs clear=\"true\"/>
+</Command>
+"
+opVerdiComponents -xmlstr \
+           "<Command delimiter=\"/\" name=\"schSession\">
+<HighlightObjs>
+<H_Nets>
+<H_Net name=\"top_I2C/reset_n\" text=\"C:1\" color=\"2\"/>
+</H_Nets>
+</HighlightObjs>
+</Command>
+"
+verdiDockWidgetHide -dock windowDock_vcstConsole_2
+verdiSetActWin -dock widgetDock_<Message>
+verdiDockWidgetHide -dock widgetDock_<Message>
+verdiDockWidgetHide -dock widgetDock_<Message>
+verdiSetActWin -win $_vcstConsole_2
+verdiDockWidgetHide -dock widgetDock_MTB_SOURCE_TAB_1
+verdiDockWidgetHide -dock windowDock_vcstConsole_2
+verdiDockWidgetHide -dock widgetDock_MTB_SOURCE_TAB_1
+verdiDockWidgetHide -dock windowDock_vcstConsole_2
+verdiSetActWin -dock widgetDock_MTB_SOURCE_TAB_1
+verdiDockWidgetHide -dock widgetDock_MTB_SOURCE_TAB_1
+verdiSetActWin -win $_vcstConsole_2
+verdiDockWidgetHide -dock windowDock_vcstConsole_2
+verdiSetActWin -dock widgetDock_MTB_SOURCE_TAB_1
+verdiDockWidgetHide -dock widgetDock_MTB_SOURCE_TAB_1
+verdiSetActWin -win $_vcstConsole_2
+debExit
